@@ -1,3 +1,6 @@
+Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.com/forking/
+
+
 *Es darf schon angefangen werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 * Medienpool als eigenes AddOn bauen
