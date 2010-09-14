@@ -10,3 +10,4 @@ h1. AddOn Benutzerverwaltung
 Anregungen:
 * Es gibt Core Rollen die nicht löschbar sind (ähnlich Core Addons)
 * Man kann beliebige weitere Rollen anlegen, die sich wiederrum aus anderen Rollen oder Rechten zusammensetzen können
+* Profilseite als Plugin der Userverwaltung
