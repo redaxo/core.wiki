@@ -26,6 +26,7 @@ Sachen wie, Version, Author, Name, Rex Versionsabhängigkeiten, Addons Version A
 *** Funktionen zu Artikeln neben "Metadaten", an EP "article_functions" andocken. (der EP ist noch zu erstellen)
 ** AddOn "system"
 ** AddOn "user"
+*** rollen einführen (Rechte verlagert sich auf "rolle", dann ist da nur ein geringfügiger Mehraufwand wenn mehrere Benutzer mit gleichen Rechten angelegt werden)
 ** AddOn "profile"
 
 * Core
