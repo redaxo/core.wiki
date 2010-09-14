@@ -1,7 +1,5 @@
 _____________________  erste schritte REDAXO Version 5.0
 
-* Wunschliste im Forum durchsehen!
-
 * Updatefähig machen. 
 ** Prinzip ist folgendes: Alle REDAXO Sourcen inkl Addons kommen wie immer in einen Ordner
 	Beim Update, wird alles in einen parallel Ordner dupilziert und ein diff läuft drüber.
@@ -11,35 +9,25 @@ _____________________  erste schritte REDAXO Version 5.0
 	dann ganz gut.
 
 * Klassen vereinheitlichen
-** rex_ooarticle, rex_oomodule, rex_ootemplate, rex_oouser, ... Eventuelle eine eigene kleine SDK welche diese
+** rex_article, rex_module... Eventuelle eine eigene kleine SDK welche diese
 Klassen beim Release immer frisch gegeneriert.. OOArticle OOCategory etc verschwinden.
-Konsequente Durchführung der KLassen (rex_oo-Prefix fuer alle Tabellen)
+Konsequente Durchführung der KLassen
 
 * AddOns
-** Reihenfolge beim Laden selbst festlegen
-** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und austauschbarer machen.
-** weg von den addon Ids.. nur noch addon namen verwenden. z.B. bei tabellennamen etc.
+** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und
+austauschbarer machen.
 ** "mediapool", "structure", "content", "system", "user", "profile"
 ** Abhaengigkeiten fest mit reinbauen. 
 ** YAML Configfile einbauen, so dass dort die Config reingeladen wird,
-Sachen wie, Version, Author, Name, Rex Versionsabhängigkeiten, Addons Version Abhängigkeiten etc.. (Mehrsprachigkeitproblem ...)
-** AddOn "structure"
-** AddOn "content"
-*** Abhängigkeit zu structure
-*** Funktionen zu Artikeln neben "Metadaten", an EP "article_functions" andocken. (der EP ist noch zu erstellen)
-** AddOn "system"
-** AddOn "user"
-*** rollen einführen (Rechte verlagert sich auf "rolle", dann ist da nur ein geringfügiger Mehraufwand wenn mehrere Benutzer mit gleichen Rechten angelegt werden)
-** AddOn "profile"
-
+Sachen wie, Version, Author, Name etc.. (Mehrsprachigkeitproblem ...)
 
 * Core
 ** Nur noch wirklich elementarste Sachen. rex_sql, addonmanager, pluginmanager,
 i18n, list, form
 
 * Configprinzip ändern
-** ala $systemConfig->set("system","SERVER","www.redaxo.de")
-** ala $systemConfig->get("image_manager","jpg_quality",80)
+** ala set_rex_config("system","SERVER","www.redaxo.de")
+** ala get_rex_config("image_manager","jpg_quality",80)
 ** mit namespace, in db und yaml file gespeichert
 ** eigener ordner für configs.
 
@@ -47,60 +35,50 @@ h2. filesystem
 
 index.php											Keine Logik mehr - nur direkter include
 /files/												normaler files ordner - bleibt
-/redaxo_media/addons/image_manager/ ....			öffentlicher addonsbereich, aus files/addons/ .. verschoben
 /redaxo/index.php									Keine Logik mehr - nur direkter include									
+/redaxo/media/addons/image_manager/ ....			öffentlicher addonsbereich, aus files/addons/ .. verschoben
 /redaxo/include/src/config.inc.php					mit verweis auf aktuellen source. z.B. auf 4.3.0
 /redaxo/include/4.3.0/								redaxo 4.3.0
 /redaxo/include/4.3.1/								redaxo 4.3.1
+
 /redaxo/include/4.3.1/config.inc.php
 /redaxo/include/4.3.1/addons/...
-/redaxo/include/4.3.1/addons/image_manager/1.0/.../classes/
-/redaxo/include/4.3.1/addons/image_manager/1.0/../media/
-/redaxo/include/4.3.1/addons/image_manager/1.0/../pages/
-/redaxo/include/4.3.1/addons/image_manager/1.0/../(in/un)stall.(sql/php)
-/redaxo/include/4.3.1/addons/image_manager/1.0/../config.inc.php
+/redaxo/include/4.3.1/addons/.../classes/
+/redaxo/include/4.3.1/addons/.../media/
+/redaxo/include/4.3.1/addons/.../pages/
+/redaxo/include/4.3.1/addons/.../(in/un)stall.(sql/php)
+/redaxo/include/4.3.1/addons/.../config.inc.php
 
 /redaxo/include/4.3.1/core/ ...[pages/classes...]
 
 
 h2. Sonstige Dinge
 
-* i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges überschreiben vermieden wird, echtes fallback einbauen
+* i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges
+überschreiben vermieden wird, echtes fallback einbauen
+
 * image_manager: effects in plugins packen.. weitere effects dadurch erlauben.
+
 * _class_loading sinnvoll einbauen.. Nach Klassenname auflösen ...
-* komponentenbasierte Architektur, markus wird das nochmal genauer erklaeren, ich war zu hohl dafür .. 
+
+* komponentenbasierte Architektur, markus wird das nochmal genauer erklaeren,
+ich war zu hohl dafür .. 
+
 * Templatingsysten überlegen.
-* alles wird zunächst bei github.com laufen und zwar private.. d.h. wir entwickeln erstmal nur für uns.. Interner Bereich darf natürlich draufschauen.
+
+* alles wird zunächst bei github.com laufen und zwar private.. d.h. wir
+entwickeln erstmal nur für uns.. Interner Bereich darf natürlich draufschauen.
+
 * Ziel ist der 1. Januar 2011 für Version 5.0 - parallel zur englischen Webseite
-* Community AddOn: Feste Strukturen + Allgemein NUtzbarer machen, so dass als Basis verwendbar - Ideen noch reinholen.
-* User AddOn: kryptischen Beschreibungen raus - i18n dafür verwenden, serialisiert ablegen.
-* Datenbank: Ein Punkt sind auf jeden FAll die Slices. Mit Prio, eigenem Ctype und nicht verschachtelter Aufbau.
-* von SVN zu GIT und Entwicklungen zunächst private abwickeln. www.github.com Konto ist schon eingerichtet. 
-* Installationsprozess vereinfachen/schönen. Schritte anzeigen die noch zu durchlaufen sind. Fertigmodule anbieten. Demos anbieten, die man auch beschreibt.. 
-* Content: Metainfo und Aktionen trennen
-* Anderes Fav Icon im Backend verwenden
-* AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen. und die Möglichkeit Kommentare pro Export zu hinterlegen
-* Flackern beim Medienpool vermeiden: http://forum.redaxo.de/ftopic14704.html
-* In Structur mit größeren Mengen an Artikeln umgehen können, Listen/ Suche, Prio nicht auf 100 ... 
-* Install / Setup / System erweitern mit Zeitzonen und Land
 
-* Jeder Funktion eigene Datei ?
-* Aufteilung in MVC, sinnvoll ?.. controller, views ordner ...
-* Schreibweisen vereinheitlichen, für Loader und allgemein
-** z.B. rex_form_select_element - /form/select/element.inc.php
-** z.B. rex_form /form.inc.php
-** ...
-* Layoutrendering vereinheitlichen - nötig ?
-* rex_form mit xform mergen ?? .. Sinnvollen Weg finden ?
-* allgemeine Funktionen in rex_base ..  keine einzelnen Funktionen mehr..
+* Community AddOn: Feste Strukturen + Allgemein NUtzbarer machen, so dass als 
+Basis verwendbar - Ideen noch reinholen.
 
-* rex_form
-** $func entfernen bzw. nicht mehr auswerten.
+* User AddOn: kryptischen Beschreibungen raus - i18n dafür verwenden, serialisiert
+ablegen.
 
-* Backend Navigationsprinzip vereinfachen. Am besten einfach als Array oder eine sehr einfache Klasse 
+* Datenbank: Ein Punkt sind auf jeden FAll die Slices. Mit Prio, eigenem Ctype
+und nicht verschachtelter Aufbau.
 
-* bei release daran denken, dass in jedem leeren Ordner eine Datei ist. Manche Entpacker ignorieren naemlich leer Ordner
-
-* REX Array entzerren und logisch aufbauen - im Moment sind viele Dinge nicht ganz strukturtiert + an REX Array Problematik bei PlugIns denken - so dass dort auch bei install in der cofngi etc der array komplett verfügbar ist.. ist er im moment nicht, da der array temporär überschrieben wird
-
-* Diese "value1" .. "link1" .. "linklist1" rausziehen und in extra tabelle legen und damit auch flexibler machen. rex_article_slice -> rex_slice und noch rex_slice_value als neue tabelle (jan) .. 
+* von SVN zu GIT und Entwicklungen zunächst private abwickeln. www.github.com
+Konto ist schon eingerichtet. 
