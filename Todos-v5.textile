@@ -64,6 +64,7 @@ h2. Sonstige Dinge
 * User AddOn: kryptischen Beschreibungen raus - i18n dafür verwenden, serialisiert ablegen.
 * Datenbank: Ein Punkt sind auf jeden FAll die Slices. Mit Prio, eigenem Ctype und nicht verschachtelter Aufbau.
 * von SVN zu GIT und Entwicklungen zunächst private abwickeln. www.github.com Konto ist schon eingerichtet. 
+* Installationsprozess vereinfachen/schönen. Schritte anzeigen die noch zu durchlaufen sind. Fertigmodule anbieten. Demos anbieten, die man auch beschreibt.. 
 
 h2. Kleinkrams / Sonstkrams
 
