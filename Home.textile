@@ -5,6 +5,7 @@
 * Templates als eigenes AddOn bauen
 * Benutzerverwaltung ale eigenes AddOn bauen
 * Struktur und Content als eigenes AddOn bauen
+* Classloader statt includes
 
 * Strukturumbau (jan)
 
