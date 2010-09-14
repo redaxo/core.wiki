@@ -96,3 +96,5 @@ h2. Sonstige Dinge
 ** $func entfernen bzw. nicht mehr auswerten.
 
 * Backend Navigationsprinzip vereinfachen. Am besten einfach als Array oder eine sehr einfache Klasse 
+
+* bei release daran denken, dass in jedem leeren Ordner eine Datei ist. Manche Entpacker ignorieren naemlich leer Ordner
