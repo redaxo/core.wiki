@@ -14,8 +14,8 @@ Klassen beim Release immer frisch gegeneriert.. OOArticle OOCategory etc verschw
 Konsequente Durchführung der KLassen (rex_oo-Prefix fuer alle Tabellen)
 
 * AddOns
-** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und
-austauschbarer machen.
+** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und austauschbarer machen.
+** weg von den addon Ids.. nur noch addon namen verwenden. z.B. bei tabellennamen etc.
 ** "mediapool", "structure", "content", "system", "user", "profile"
 ** Abhaengigkeiten fest mit reinbauen. 
 ** YAML Configfile einbauen, so dass dort die Config reingeladen wird,
@@ -28,6 +28,7 @@ Sachen wie, Version, Author, Name, Rex Versionsabhängigkeiten, Addons Version A
 ** AddOn "user"
 *** rollen einführen (Rechte verlagert sich auf "rolle", dann ist da nur ein geringfügiger Mehraufwand wenn mehrere Benutzer mit gleichen Rechten angelegt werden)
 ** AddOn "profile"
+
 
 * Core
 ** Nur noch wirklich elementarste Sachen. rex_sql, addonmanager, pluginmanager,
