@@ -7,7 +7,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Module als eigenes AddOn bauen (jan)
 * Templates als eigenes AddOn bauen (markus)
 * Benutzerverwaltung als eigenes AddOn bauen (jan)
-* Struktur und Content als eigenes AddOn bauen (markus)
+* Struktur, Content und Linkmap als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
 Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate erstmal im Core belassen)
