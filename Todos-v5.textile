@@ -14,6 +14,7 @@ Klassen beim Release immer frisch gegeneriert.. OOArticle OOCategory etc verschw
 Konsequente Durchführung der KLassen (rex_oo-Prefix fuer alle Tabellen)
 
 * AddOns
+** Reihenfolge beim Laden selbst festlegen
 ** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und austauschbarer machen.
 ** weg von den addon Ids.. nur noch addon namen verwenden. z.B. bei tabellennamen etc.
 ** "mediapool", "structure", "content", "system", "user", "profile"
