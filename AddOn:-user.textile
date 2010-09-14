@@ -6,8 +6,3 @@ h1. AddOn Benutzerverwaltung
 * perms mit translate: belegen, damit klarere Beschreibungen rauskommen
 * Langbeschreibungen optional einsetzen können
 * Rechte versuchen über Checkboxen abzuwickeln.
-
-Anregungen:
-* Es gibt Core Rollen die nicht löschbar sind (ähnlich Core Addons)
-* Man kann beliebige weitere Rollen anlegen, die sich wiederrum aus anderen Rollen oder Rechten zusammensetzen können
-* Profilseite als Plugin der Userverwaltung
