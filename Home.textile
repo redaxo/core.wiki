@@ -4,10 +4,10 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 *Es darf schon angefangen werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 * Medienpool als eigenes AddOn bauen
-* Module als eigenes AddOn bauen
+* Module als eigenes AddOn bauen (markus)
 * Templates als eigenes AddOn bauen (markus)
 * Benutzerverwaltung ale eigenes AddOn bauen
-* Struktur und Content als eigenes AddOn bauen
+* Struktur und Content als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
 Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate erstmal im Core belassen)
