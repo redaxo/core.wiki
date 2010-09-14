@@ -1,5 +1,7 @@
 _____________________  erste schritte REDAXO Version 5.0
 
+* Wunschliste im Forum durchsehen!
+
 * Updatefähig machen. 
 ** Prinzip ist folgendes: Alle REDAXO Sourcen inkl Addons kommen wie immer in einen Ordner
 	Beim Update, wird alles in einen parallel Ordner dupilziert und ein diff läuft drüber.
