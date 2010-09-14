@@ -1,22 +1,15 @@
 Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.com/forking/
 
-
 *Es darf schon angefangen werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 * Medienpool als eigenes AddOn bauen (jan)
 * Module als eigenes AddOn bauen (jan)
 * Templates als eigenes AddOn bauen (markus)
 * Benutzerverwaltung als eigenes AddOn bauen (jan)
-* Struktur, Content und Linkmap als eigenes AddOn bauen (markus)
+* Struktur mit plugins Content und Linkmap als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
-To Discuss:
-* Profile als Plugin der Benutzerverwaltung??
-
-
 Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate erstmal im Core belassen)
-
-* Strukturumbau (jan)
 
 Bitte noch keine neuen Funktionen bauen - erstmal nur die vorhandenen Inhalte umbauen.. So dass es funktioniert.. und dann nach und nach werden die Features aufgedröselt.
 
