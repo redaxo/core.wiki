@@ -1,8 +1,9 @@
 Is the most important array at the moment, which means, that we have to define exactly what we do and where.. Probably we have to change some definitions. 
 
-REX['ADDONS'] ... includes all AddOnObjects
+$REX['ADDONS'] ... includes all AddOnObjects
 
-REX['ARTICLE_ID'] ... the current Article ID
-REX['CUR_CLANG_ID'] ... the current Language ID
+$REX['ARTICLE_ID'] ... the current Article ID
+$REX['CUR_CLANG_ID'] ... the current Language ID
+$REX['PAGES'] ... current Navigation Backend Pages
 
 ... please extend this
