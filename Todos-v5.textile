@@ -53,31 +53,21 @@ index.php											Keine Logik mehr - nur direkter include
 
 h2. Sonstige Dinge
 
-* i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges
-überschreiben vermieden wird, echtes fallback einbauen
-
+* i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges überschreiben vermieden wird, echtes fallback einbauen
 * image_manager: effects in plugins packen.. weitere effects dadurch erlauben.
-
 * _class_loading sinnvoll einbauen.. Nach Klassenname auflösen ...
-
-* komponentenbasierte Architektur, markus wird das nochmal genauer erklaeren,
-ich war zu hohl dafür .. 
-
+* komponentenbasierte Architektur, markus wird das nochmal genauer erklaeren, ich war zu hohl dafür .. 
 * Templatingsysten überlegen.
-
-* alles wird zunächst bei github.com laufen und zwar private.. d.h. wir
-entwickeln erstmal nur für uns.. Interner Bereich darf natürlich draufschauen.
-
+* alles wird zunächst bei github.com laufen und zwar private.. d.h. wir entwickeln erstmal nur für uns.. Interner Bereich darf natürlich draufschauen.
 * Ziel ist der 1. Januar 2011 für Version 5.0 - parallel zur englischen Webseite
+* Community AddOn: Feste Strukturen + Allgemein NUtzbarer machen, so dass als Basis verwendbar - Ideen noch reinholen.
+* User AddOn: kryptischen Beschreibungen raus - i18n dafür verwenden, serialisiert ablegen.
+* Datenbank: Ein Punkt sind auf jeden FAll die Slices. Mit Prio, eigenem Ctype und nicht verschachtelter Aufbau.
+* von SVN zu GIT und Entwicklungen zunächst private abwickeln. www.github.com Konto ist schon eingerichtet. 
 
-* Community AddOn: Feste Strukturen + Allgemein NUtzbarer machen, so dass als 
-Basis verwendbar - Ideen noch reinholen.
+h2. Kleinkrams
 
-* User AddOn: kryptischen Beschreibungen raus - i18n dafür verwenden, serialisiert
-ablegen.
-
-* Datenbank: Ein Punkt sind auf jeden FAll die Slices. Mit Prio, eigenem Ctype
-und nicht verschachtelter Aufbau.
-
-* von SVN zu GIT und Entwicklungen zunächst private abwickeln. www.github.com
-Konto ist schon eingerichtet. 
+* Content: Metainfo und Aktionen trennen
+* Anderes Fav Icon im Backend verwenden
+* AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen.
+* Flackern beim Medienpool vermeiden: http://forum.redaxo.de/ftopic14704.html
