@@ -92,4 +92,7 @@ h2. Sonstige Dinge
 * rex_form mit xform mergen ?? .. Sinnvollen Weg finden ?
 * allgemeine Funktionen in rex_base ..  keine einzelnen Funktionen mehr..
 
+* rex_form
+** $func entfernen bzw. nicht mehr auswerten.
+
 * Backend Navigationsprinzip vereinfachen. Am besten einfach als Array oder eine sehr einfache Klasse 
