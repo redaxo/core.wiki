@@ -20,6 +20,13 @@ austauschbarer machen.
 ** Abhaengigkeiten fest mit reinbauen. 
 ** YAML Configfile einbauen, so dass dort die Config reingeladen wird,
 Sachen wie, Version, Author, Name, Rex Versionsabhängigkeiten, Addons Version Abhängigkeiten etc.. (Mehrsprachigkeitproblem ...)
+** AddOn "structure"
+** AddOn "content"
+*** Abhängigkeit zu structure
+*** Funktionen zu Artikeln neben "Metadaten", an EP "article_functions" andocken. (der EP ist noch zu erstellen)
+** AddOn "system"
+** AddOn "user"
+** AddOn "profile"
 
 * Core
 ** Nur noch wirklich elementarste Sachen. rex_sql, addonmanager, pluginmanager,
