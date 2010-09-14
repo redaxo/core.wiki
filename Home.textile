@@ -5,7 +5,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 
 * Medienpool als eigenes AddOn bauen
 * Module als eigenes AddOn bauen
-* Templates als eigenes AddOn bauen
+* Templates als eigenes AddOn bauen (markus)
 * Benutzerverwaltung ale eigenes AddOn bauen
 * Struktur und Content als eigenes AddOn bauen
 * Classloader statt includes (markus)
