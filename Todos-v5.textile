@@ -69,5 +69,5 @@ h2. Kleinkrams
 
 * Content: Metainfo und Aktionen trennen
 * Anderes Fav Icon im Backend verwenden
-* AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen.
+* AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen. und die Möglichkeit Kommentare pro Export zu hinterlegen
 * Flackern beim Medienpool vermeiden: http://forum.redaxo.de/ftopic14704.html
