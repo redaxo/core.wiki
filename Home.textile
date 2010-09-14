@@ -5,7 +5,9 @@
 * Templates als eigenes AddOn bauen
 * Benutzerverwaltung ale eigenes AddOn bauen
 * Struktur und Content als eigenes AddOn bauen
-* Classloader statt includes
+* Classloader statt includes (markus)
+
+Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate erstmal im Core belassen)
 
 * Strukturumbau (jan)
 
