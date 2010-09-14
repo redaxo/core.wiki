@@ -1,0 +1,8 @@
+h1. MetaInfo
+
+* weg von den rxids.. also nur namen verwenden - in der Tabelle wie auch den Funktionsbezeichnungen
+* API bauen, um bei anderen AddOn z.B. bei Install, diese verwenden zu können und somit einfacher erweiterbar machen
+* Vielleicht noch sowas wie eine "repair" Funktion, die nur vorhandene Dinge korrigiert. Z.B. Tabellenspalten nicht loescht und neu anlegt..
+* Mehr ist meines Erachtens (jan) nicht nötig.
+
+
