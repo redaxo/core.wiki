@@ -73,3 +73,4 @@ h2. Kleinkrams / Sonstkrams
 * AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen. und die Möglichkeit Kommentare pro Export zu hinterlegen
 * Flackern beim Medienpool vermeiden: http://forum.redaxo.de/ftopic14704.html
 * In Structur mit größeren Mengen an Artikeln umgehen können, Listen/ Suche, Prio nicht auf 100 ... 
+* Install / Setup / System erweitern mit Zeitzonen und Land
