@@ -9,9 +9,9 @@ _____________________  erste schritte REDAXO Version 5.0
 	dann ganz gut.
 
 * Klassen vereinheitlichen
-** rex_article, rex_module... Eventuelle eine eigene kleine SDK welche diese
+** rex_ooarticle, rex_oomodule, rex_ootemplate, rex_oouser, ... Eventuelle eine eigene kleine SDK welche diese
 Klassen beim Release immer frisch gegeneriert.. OOArticle OOCategory etc verschwinden.
-Konsequente Durchführung der KLassen
+Konsequente Durchführung der KLassen (rex_oo-Prefix fuer alle Tabellen)
 
 * AddOns
 ** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und
@@ -19,15 +19,15 @@ austauschbarer machen.
 ** "mediapool", "structure", "content", "system", "user", "profile"
 ** Abhaengigkeiten fest mit reinbauen. 
 ** YAML Configfile einbauen, so dass dort die Config reingeladen wird,
-Sachen wie, Version, Author, Name etc.. (Mehrsprachigkeitproblem ...)
+Sachen wie, Version, Author, Name, Rex Versionsabhängigkeiten, Addons Version Abhängigkeiten etc.. (Mehrsprachigkeitproblem ...)
 
 * Core
 ** Nur noch wirklich elementarste Sachen. rex_sql, addonmanager, pluginmanager,
 i18n, list, form
 
 * Configprinzip ändern
-** ala set_rex_config("system","SERVER","www.redaxo.de")
-** ala get_rex_config("image_manager","jpg_quality",80)
+** ala $systemConfig->set("system","SERVER","www.redaxo.de")
+** ala $systemConfig->get("image_manager","jpg_quality",80)
 ** mit namespace, in db und yaml file gespeichert
 ** eigener ordner für configs.
 
@@ -42,11 +42,11 @@ index.php											Keine Logik mehr - nur direkter include
 /redaxo/include/4.3.1/								redaxo 4.3.1
 /redaxo/include/4.3.1/config.inc.php
 /redaxo/include/4.3.1/addons/...
-/redaxo/include/4.3.1/addons/.../classes/
-/redaxo/include/4.3.1/addons/.../media/
-/redaxo/include/4.3.1/addons/.../pages/
-/redaxo/include/4.3.1/addons/.../(in/un)stall.(sql/php)
-/redaxo/include/4.3.1/addons/.../config.inc.php
+/redaxo/include/4.3.1/addons/image_manager/1.0/.../classes/
+/redaxo/include/4.3.1/addons/image_manager/1.0/../media/
+/redaxo/include/4.3.1/addons/image_manager/1.0/../pages/
+/redaxo/include/4.3.1/addons/image_manager/1.0/../(in/un)stall.(sql/php)
+/redaxo/include/4.3.1/addons/image_manager/1.0/../config.inc.php
 
 /redaxo/include/4.3.1/core/ ...[pages/classes...]
 
