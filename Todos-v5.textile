@@ -102,3 +102,5 @@ h2. Sonstige Dinge
 * bei release daran denken, dass in jedem leeren Ordner eine Datei ist. Manche Entpacker ignorieren naemlich leer Ordner
 
 * REX Array entzerren und logisch aufbauen - im Moment sind viele Dinge nicht ganz strukturtiert + an REX Array Problematik bei PlugIns denken - so dass dort auch bei install in der cofngi etc der array komplett verfügbar ist.. ist er im moment nicht, da der array temporär überschrieben wird
+
+* Diese "value1" .. "link1" .. "linklist1" rausziehen und in extra tabelle legen und damit auch flexibler machen. rex_article_slice -> rex_slice und noch rex_slice_value als neue tabelle (jan) .. 
