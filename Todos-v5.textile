@@ -15,6 +15,10 @@ _____________________  erste schritte REDAXO Version 5.0
 Klassen beim Release immer frisch gegeneriert.. OOArticle OOCategory etc verschwinden.
 Konsequente Durchführung der KLassen (rex_oo-Prefix fuer alle Tabellen)
 
+* form Klasse
+** addDateField, addTimeField, addDateTimeField 
+** Sprachabhängigkeit fehlt, Datensatz kann mehrsprachig sein, Aufbau wie bei rex_article
+
 * AddOns
 ** Reihenfolge beim Laden selbst festlegen
 ** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und austauschbarer machen.
