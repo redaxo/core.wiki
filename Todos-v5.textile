@@ -20,7 +20,7 @@ Konsequente Durchführung der KLassen (rex_oo-Prefix fuer alle Tabellen)
 ** Sprachabhängigkeit fehlt, Datensatz kann mehrsprachig sein, Aufbau wie bei rex_article
 
 * AddOns
-** Reihenfolge beim Laden selbst festlegen
+** Reihenfolge beim Laden selbst festlegen (DONE, Markus)
 ** Core Sachen so weit wie moeglich in AddOns packen und so flexibler und austauschbarer machen.
 ** weg von den addon Ids.. nur noch addon namen verwenden. z.B. bei tabellennamen etc.
 ** "mediapool", "structure", "content", "system", "user", "profile"
@@ -71,17 +71,17 @@ h2. Sonstige Dinge
 
 * i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges überschreiben vermieden wird, echtes fallback einbauen
 * image_manager: effects in plugins packen.. weitere effects dadurch erlauben.
-* _class_loading sinnvoll einbauen.. Nach Klassenname auflösen ...
+* _class_loading sinnvoll einbauen.. Nach Klassenname auflösen ... (DONE, Markus)
 * komponentenbasierte Architektur, markus wird das nochmal genauer erklaeren, ich war zu hohl dafür .. 
-* Templatingsysten überlegen.
+* Templatingsysten überlegen (DONE, Markus).
 * alles wird zunächst bei github.com laufen und zwar private.. d.h. wir entwickeln erstmal nur für uns.. Interner Bereich darf natürlich draufschauen.
 * Ziel ist der 1. Januar 2011 für Version 5.0 - parallel zur englischen Webseite
 * Community AddOn: Feste Strukturen + Allgemein NUtzbarer machen, so dass als Basis verwendbar - Ideen noch reinholen.
 * User AddOn: kryptischen Beschreibungen raus - i18n dafür verwenden, serialisiert ablegen.
-* Datenbank: Ein Punkt sind auf jeden FAll die Slices. Mit Prio, eigenem Ctype und nicht verschachtelter Aufbau.
+* Datenbank: Ein Punkt sind auf jeden Fall die Slices. Mit Prio, eigenem Ctype und nicht verschachtelter Aufbau.
 * von SVN zu GIT und Entwicklungen zunächst private abwickeln. www.github.com Konto ist schon eingerichtet. 
 * Installationsprozess vereinfachen/schönen. Schritte anzeigen die noch zu durchlaufen sind. Fertigmodule anbieten. Demos anbieten, die man auch beschreibt.. 
-* Content: Metainfo und Aktionen trennen
+* Content: Metainfo und Meta-Aktionen trennen
 * Anderes Fav Icon im Backend verwenden
 * AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen. und die Möglichkeit Kommentare pro Export zu hinterlegen
 * Flackern beim Medienpool vermeiden: http://forum.redaxo.de/ftopic14704.html
@@ -101,7 +101,7 @@ h2. Sonstige Dinge
 * rex_form
 ** $func entfernen bzw. nicht mehr auswerten.
 
-* Backend Navigationsprinzip vereinfachen. Am besten einfach als Array oder eine sehr einfache Klasse 
+* Backend Navigationsprinzip vereinfachen. Am besten  als eine sehr einfache Klasse 
 
 * bei release daran denken, dass in jedem leeren Ordner eine Datei ist. Manche Entpacker ignorieren naemlich leer Ordner
 
