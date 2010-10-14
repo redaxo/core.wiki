@@ -70,7 +70,7 @@ index.php											Keine Logik mehr - nur direkter include
 h2. Sonstige Dinge
 
 * i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges überschreiben vermieden wird, echtes fallback einbauen
-* image_manager: effects in plugins packen.. weitere effects dadurch erlauben.
+* image_manager: effects in plugins packen.. weitere effects dadurch erlauben. (Markus: Find ich nicht gut)
 * _class_loading sinnvoll einbauen.. Nach Klassenname auflösen ... (DONE, Markus)
 * komponentenbasierte Architektur, markus wird das nochmal genauer erklaeren, ich war zu hohl dafür .. 
 * Templatingsysten überlegen (DONE, Markus).
