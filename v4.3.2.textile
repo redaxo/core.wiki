@@ -4,3 +4,4 @@ Alles was in die 4.3.2 reingehört...
 ** http://forum.redaxo.de/sutra85939.html#85939
 ** http://forum.redaxo.de/ftopic15485.html
 ** http://forum.redaxo.de/sutra84740.html#84740  -> http://bugs.redaxo.de/showreport.php?bugid=155
+** http://wiki.redaxo.de/index.php?n=R4.FAQ#MetainfosUpdate421to43
