@@ -69,6 +69,9 @@ index.php											Keine Logik mehr - nur direkter include
 
 h2. Sonstige Dinge
 
+* Medienpool
+** images on demand laden, nicht alle am anfang http://code.google.com/p/jquery-images-ondemand/
+** Flackern vermeiden: http://forum.redaxo.de/ftopic14704.html
 * i18n: mit namespace, damit kein kürzel mehr nötig und auch sich gegenseitiges überschreiben vermieden wird, echtes fallback einbauen
 * image_manager: effects in plugins packen.. weitere effects dadurch erlauben. (Markus: Find ich nicht gut)
 * _class_loading sinnvoll einbauen.. Nach Klassenname auflösen ... (DONE, Markus)
@@ -84,7 +87,6 @@ h2. Sonstige Dinge
 * Content: Metainfo und Meta-Aktionen trennen
 * Anderes Fav Icon im Backend verwenden
 * AddOn: Im/Export: Sortierung der Dateien angleichen. Am besten nach Namen. und die Möglichkeit Kommentare pro Export zu hinterlegen
-* Flackern beim Medienpool vermeiden: http://forum.redaxo.de/ftopic14704.html
 * In Structur mit größeren Mengen an Artikeln umgehen können, Listen/ Suche, Prio nicht auf 100 ... 
 * Install / Setup / System erweitern mit Zeitzonen und Land
 
