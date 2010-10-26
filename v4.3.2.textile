@@ -1,5 +1,5 @@
 Alles was in die 4.3.2 reingehört...
 
-* Bugfixes (TODO)
+* Bugfixes TODO
 ** http://forum.redaxo.de/sutra85939.html#85939
 ** http://forum.redaxo.de/ftopic15485.html
