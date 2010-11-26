@@ -7,3 +7,4 @@ Alles was in die 4.3.2 reingehört...
 ** -http://wiki.redaxo.de/index.php?n=R4.FAQ#MetainfosUpdate421to43- (fixed, Robert)
 ** -http://forum.redaxo.de/ftopic15573.html- (fixed, Gregor)
 ** http://forum.redaxo.de/sutra83991.html#83991
+**Artikel hat Template 1, Template hat Modul 1. Artikel bekommt Template 2 (Modul 1 nicht zugewiesen), Block kann editiert aber nicht gespeichert werden -> vorher muss schon "keine Editererlaubnis" kommen und ein Hinweis warum nicht (Rechte hat der User ja)
