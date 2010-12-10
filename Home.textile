@@ -16,5 +16,3 @@ Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate ers
 Bitte noch keine neuen Funktionen bauen - erstmal nur die vorhandenen Inhalte umbauen.. So dass es funktioniert.. und dann nach und nach werden die Features aufgedröselt.
 
 Todos REX Version 5, [[Todos v5]]
-
-Todos REX 4.3.x [[v4.3.2]]
