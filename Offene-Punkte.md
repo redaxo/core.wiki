@@ -1,2 +1,3 @@
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen
 * Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben
+* Abhängigkeiten checken: Wenn man Setup erneut durchführt will REX zuerst die Addons deinstallieren, was gegen die Abhängigkeitsregeln verstößt. Ggf. muss dies auch in 2 Phasen passieren (Alle Addons zuerst in umgekehrter Reihenfolge deinstallieren und danach in regulärer Reihenfolge wieder installieren...
