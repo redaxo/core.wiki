@@ -1,8 +1,6 @@
-Sollen wir gleich auf english gehen ?
-
 Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.com/forking/
 
-*Es darf schon angefangen werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
+*Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen
@@ -11,11 +9,13 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Problem: Abhängigkeiten von strucure / linkmap in der Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
 * Uebersetzungen fuer Rechte/Optionen einpflegen
 * Klassen in PHP5 Syntax ueberfuehren
-* Demos in UTF8
-* Alle Sprachdateien in UTF8
-* Alle ISO Ueberreste entfernen
+* UTF-8
+** Demos in UTF8
+** Alle Sprachdateien in UTF8
+** Alle ISO Ueberreste entfernen
 * Lastchanges alle Aenderungen nachtragen
 * Metadata funktionen aus Metadaten formular in separaten Reiter
+** Strukturfunktionen von Inhaltsfunktionen trennen?
 * rexConfig
 * beliebig viele rex-values/links/medias, separate tabelle fuer die werte (da sehr tiefer eingriff ggf. erst in R5.1?)
 * Setup mit Zeitzonen/Land Einstellung
