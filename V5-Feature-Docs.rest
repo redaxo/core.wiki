@@ -23,8 +23,11 @@ be_dashboard:
       - session
       - pcre
     addons:
-      templates:
+      structure:
         version: '1.0'
+        plugins:
+          content:
+            min-version: '1.3'
       modules:
         min-version: '1.0'  
         max-version: '1.1'  
