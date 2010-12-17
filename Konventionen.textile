@@ -1,5 +1,0 @@
-h2. Addon
-
-* Wenn ein Ordner /lib im Addon exisitert, wird dieser automatisch zum Class-Loading hizugefügt
-* Wenn ein Ordner /fragments im Addon exisitiert, wird dieser automatisch dem Fragment-Loading hinzugefügt
-* Wenn ein Ordner /lang im Addon existiert, wird dieser automatisch für das Laden der Backend-Sprachen hinzugefügt
