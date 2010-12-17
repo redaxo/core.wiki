@@ -7,3 +7,9 @@
 * Demos in UTF8
 * Alle Sprachdateien in UTF8
 * Alle ISO Ueberreste entfernen
+* Lastchanges alle Aenderungen nachtragen
+* Metadata funktionen aus Metadaten formular in separaten Reiter
+* rexConfig
+* beliebig viele rex-values/links/medias, separate tabelle fuer die werte (da sehr tiefer eingriff ggf. erst in R5.1?)
+* Setup mit Zeitzonen/Land Einstellung
+* Setup schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
