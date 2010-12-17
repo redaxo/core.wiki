@@ -1,5 +1,3 @@
-[[Neue Errungenschaften in V5]]
-
 Sollen wir gleich auf english gehen ?
 
 Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.com/forking/
@@ -33,4 +31,4 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 
 Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate erstmal im Core belassen)
 
-Todos REX Version 5, [[Todos v5]]
+Todos REX Version 5, [[Todos v5]], [[V5 Feature-Docs]]
