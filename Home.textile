@@ -17,6 +17,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** mit Zeitzonen/Land Einstellung
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
+** MySQL Versionsüberprüfung
 * [[Umbenennungen]]
 
 *Erledigt*
