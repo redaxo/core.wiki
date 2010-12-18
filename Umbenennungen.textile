@@ -6,9 +6,6 @@ h2. Vorschläge
 ** rex_file -> rex_media
 ** rex_file_category -> rex_media_category
 * $REX['VF'] -> $REX['VERSION_FOLDER']
-* I18N
-** i18n -> rex_i18n
-** $I18N -> $REX['I18N']
 * include-Ordner umbenennen, sodass $REX['INCLUDE_PATH‘] auf den momentanen $REX['SRC_PATH'] zeigen kann (Dann muss in den Addons weniger angepasst werden)
 ** Erste Idee:
 *** redaxo/system/ -> $REX['SYSTEM_PATH']
@@ -18,3 +15,8 @@ h2. Vorschläge
 *** redaxo/src/ -> $REX['SRC_PATH']
 *** redaxo/src/config.inc.php (ohne extra Ordner)
 *** redaxo/src/5.0/ -> $REX['INCLUDE_PATH']
+
+h2. Erledigt
+* I18N
+** i18n -> rex_i18n
+** $I18N -> $REX['I18N']
