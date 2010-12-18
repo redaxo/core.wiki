@@ -3,7 +3,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
-* Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen
 * Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben
 * Problem: Abhängigkeiten von mediapool / linkmap in rex_form
 * Problem: Abhängigkeiten von strucure / linkmap in der Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
@@ -21,6 +20,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * [[Umbenennungen]]
 
 *Erledigt*
+* Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
 * UTF-8 (gregor)
 ** Demos in UTF8
 ** Alle Sprachdateien in UTF8
