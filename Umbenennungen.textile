@@ -1,6 +1,5 @@
 h2. Vorschläge
 
-* OOArticle, OOAddon etc. -> rex_ooarticle, rex_ooaddon etc.
 * In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Datenbank
 ** rex_file -> rex_media
@@ -16,6 +15,7 @@ h2. Vorschläge
 *** redaxo/src/5.0/ -> $REX['INCLUDE_PATH']
 
 h2. Erledigt
+* OOArticle, OOAddon etc. -> rex_ooarticle, rex_ooaddon etc.
 * $REX['VF'] -> $REX['VERSION_FOLDER']
 * I18N
 ** i18n -> rex_i18n
