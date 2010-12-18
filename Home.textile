@@ -19,6 +19,9 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
 ** MySQL Versionsüberprüfung
 * [[Umbenennungen]]
+* Addon Ladereihenfolge
+** geht verloren, wenn neue Addons hinzukommen
+** compat Addon muss standardmäßig ganz oben stehen
 
 *Erledigt*
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
