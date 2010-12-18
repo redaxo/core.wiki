@@ -17,6 +17,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Setup mit Zeitzonen/Land Einstellung
 * Setup schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 * Setup mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
+* [[Umbenennungen]]
 
 *Erledigt*
 * UTF-8 (gregor)
