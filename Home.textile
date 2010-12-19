@@ -22,6 +22,8 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Addon Ladereihenfolge
 ** geht verloren, wenn neue Addons hinzukommen
 ** compat Addon muss standardmäßig ganz oben stehen
+* compat addon
+** Bei Installation symlink von /layout nach /core/layout erstellen, dann sind die top.php/bottom.php weiterhin unter $REX['INCLUDE_PATH'].'/layout/top.php' erreichbar... ?
 
 *Erledigt*
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
