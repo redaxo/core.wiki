@@ -11,7 +11,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Lastchanges alle Aenderungen nachtragen
 * Metadata funktionen aus Metadaten formular in separaten Reiter
 ** Strukturfunktionen von Inhaltsfunktionen trennen?
-* rexConfig
+* rexConfig (markus)
 * beliebig viele rex-values/links/medias, separate tabelle fuer die werte (da sehr tiefer eingriff ggf. erst in R5.1?)
 * Setup 
 ** mit Zeitzonen/Land Einstellung
