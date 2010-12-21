@@ -7,7 +7,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Problem: Abhängigkeiten von mediapool / linkmap in rex_form
 * Problem: Abhängigkeiten von strucure / linkmap in der Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
 * Uebersetzungen fuer Rechte/Optionen einpflegen
-* Klassen in PHP5 Syntax ueberfuehren
+* Klassen in PHP5 Syntax ueberfuehren (gregor)
 * Lastchanges alle Aenderungen nachtragen
 * Metadata funktionen aus Metadaten formular in separaten Reiter
 ** Strukturfunktionen von Inhaltsfunktionen trennen?
