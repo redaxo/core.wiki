@@ -27,6 +27,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** compat Addon muss standardmäßig ganz oben stehen
 * compat addon
 ** Bei Installation symlink von /layout nach /core/layout erstellen, dann sind die top.php/bottom.php weiterhin unter $REX['INCLUDE_PATH'].'/layout/top.php' erreichbar... ?
+* Sprachschlüssel in Addons verschieben
 
 *Erledigt*
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
