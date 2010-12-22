@@ -42,6 +42,4 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Struktur mit plugins Content und Linkmap als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
-Zuerst Templates, Module, Benutzer (jeweils erstmal die Verwaltung, generate erstmal im Core belassen)
-
 Todos REX Version 5, [[Todos v5]], [[V5 Feature-Docs]]
