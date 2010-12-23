@@ -7,11 +7,10 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
-** ==rex_ooMedia::_getExtension im Image Manager (rex_image)==
+** ==rex_ooMedia::_getExtension() im Image Manager (rex_image)==
 ** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import)
 ** rex_ooArticle in rex_getUrl() (rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?))
 * Uebersetzungen fuer Rechte/Optionen einpflegen
-* Klassen in PHP5 Syntax ueberfuehren (gregor)
 * Lastchanges alle Aenderungen nachtragen
 * Metadata funktionen aus Metadaten formular in separaten Reiter
 ** Strukturfunktionen von Inhaltsfunktionen trennen?
@@ -29,8 +28,10 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * compat addon
 ** Bei Installation symlink von /layout nach /core/layout erstellen, dann sind die top.php/bottom.php weiterhin unter $REX['INCLUDE_PATH'].'/layout/top.php' erreichbar... ?
 * Sprachschlüssel in Addons verschieben
+* lib Ordner nutzen (image manager, phpmailer)
 
 *Erledigt*
+* Klassen in PHP5 Syntax ueberfuehren (gregor)
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
 * UTF-8 (gregor)
 ** Demos in UTF8
