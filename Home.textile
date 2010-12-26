@@ -3,7 +3,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
-* Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben (markus)
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
@@ -33,6 +32,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Magic quotes Problematik
 
 *Erledigt*
+* Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben (markus)
 * Klassen in PHP5 Syntax ueberfuehren (gregor)
 * Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
 * UTF-8 (gregor)
