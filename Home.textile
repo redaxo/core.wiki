@@ -30,6 +30,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** Bei Installation symlink von /layout nach /core/layout erstellen, dann sind die top.php/bottom.php weiterhin unter $REX['INCLUDE_PATH'].'/layout/top.php' erreichbar... ?
 * Sprachschlüssel in Addons verschieben
 * lib Ordner nutzen (image manager, phpmailer)
+* Magic quotes Problematik
 
 *Erledigt*
 * Klassen in PHP5 Syntax ueberfuehren (gregor)
