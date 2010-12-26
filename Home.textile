@@ -14,7 +14,9 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** Strukturfunktionen von Inhaltsfunktionen trennen?
 * rexConfig (markus)
 ** Was genau soll hier alles rein? Einfaches lesen/schreiben von .yml Dateien geht bereits mit den sfYaml* Klassen
-* beliebig viele rex-values/links/medias, separate tabelle fuer die werte (da sehr tiefer eingriff ggf. erst in R5.1?)
+* Datenbankstruktur
+** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
+** slice tabelle als nested set (-> all. Nested set API erstellen)
 * Setup 
 ** mit Zeitzonen/Land Einstellung
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
