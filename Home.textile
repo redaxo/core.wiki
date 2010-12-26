@@ -19,7 +19,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** mit Zeitzonen/Land Einstellung
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
-** MySQL Versionsüberprüfung
 * [[Umbenennungen]]
 * Addon Ladereihenfolge
 ** geht verloren, wenn neue Addons hinzukommen
@@ -31,6 +30,8 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Magic quotes Problematik
 
 *Erledigt*
+* Setup 
+** MySQL Versionsüberprüfung (markus)
 * Uebersetzungen fuer Rechte/Optionen einpflegen (markus)
 * Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben (markus)
 * Klassen in PHP5 Syntax ueberfuehren (gregor)
