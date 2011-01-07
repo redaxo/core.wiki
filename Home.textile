@@ -10,8 +10,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import)
 ** rex_ooArticle in rex_getUrl() (rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?))
 * Lastchanges alle Aenderungen nachtragen
-* Metadata funktionen aus Metadaten formular in separaten Reiter
-** Strukturfunktionen von Inhaltsfunktionen trennen?
 * rexConfig (markus)
 ** Was genau soll hier alles rein? Einfaches lesen/schreiben von .yml Dateien geht bereits mit den sfYaml* Klassen
 * Datenbankstruktur
@@ -32,6 +30,8 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 
 *Erledigt*
 * Setup 
+* Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
+** _Offen: Strukturfunktionen von Inhaltsfunktionen trennen?_
 ** mit Zeitzonen/Land Einstellung (markus)
 ** MySQL Versionsüberprüfung (markus)
 * Uebersetzungen fuer Rechte/Optionen einpflegen (markus)
