@@ -18,7 +18,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
 ** slice tabelle als nested set (-> all. Nested set API erstellen)
 * Setup 
-** mit Zeitzonen/Land Einstellung
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
 * [[Umbenennungen]]
@@ -33,6 +32,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 
 *Erledigt*
 * Setup 
+** mit Zeitzonen/Land Einstellung (markus)
 ** MySQL Versionsüberprüfung (markus)
 * Uebersetzungen fuer Rechte/Optionen einpflegen (markus)
 * Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben (markus)
