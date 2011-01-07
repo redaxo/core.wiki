@@ -29,9 +29,9 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Magic quotes Problematik
 
 *Erledigt*
-* Setup 
 * Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
 ** _Offen: Strukturfunktionen von Inhaltsfunktionen trennen?_
+* Setup 
 ** mit Zeitzonen/Land Einstellung (markus)
 ** MySQL Versionsüberprüfung (markus)
 * Uebersetzungen fuer Rechte/Optionen einpflegen (markus)
