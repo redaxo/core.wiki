@@ -10,7 +10,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 ** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import)
 ** rex_ooArticle in rex_getUrl() (rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?))
 * Lastchanges alle Aenderungen nachtragen
-* rexConfig (markus)
 ** Was genau soll hier alles rein? Einfaches lesen/schreiben von .yml Dateien geht bereits mit den sfYaml* Klassen
 * Datenbankstruktur
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
@@ -29,6 +28,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * Magic quotes Problematik
 
 *Erledigt*
+* rexConfig (markus)
 * Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
 ** _Offen: Strukturfunktionen von Inhaltsfunktionen trennen?_
 * Setup 
