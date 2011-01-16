@@ -3,6 +3,8 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
+* Eigenstaendige NestedSet API (markus, in separatem Github Repos)
+* Datenbank handling umstellen auf PDO, http://php.net/pdo
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
@@ -28,6 +30,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 * lib Ordner nutzen (image manager, phpmailer)
 * Magic quotes Problematik
 * Strukturfunktionen von Inhaltsfunktionen trennen ?
+
 
 *Erledigt*
 * rexConfig (markus)
