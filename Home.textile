@@ -3,7 +3,6 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
-* rex_config verwenden (statt DYN-Bereiche) (gregor)
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * Datenbank handling umstellen auf PDO, http://php.net/pdo
 * Abhängigkeiten auflösen
@@ -35,6 +34,7 @@ Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.co
 
 
 *Erledigt*
+* rex_config verwenden (statt DYN-Bereiche) (gregor) _Offen: phpmailer_
 * rexConfig (markus)
 * Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
 * Setup 
