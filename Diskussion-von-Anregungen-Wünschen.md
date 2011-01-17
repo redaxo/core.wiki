@@ -4,7 +4,7 @@ Nur damit man die übersicht nicht verliert.
 
 ## Entscheidung steht noch aus
 
-* Module auf Kategorie. beschränken
+* Module auf Kategorien beschränken
 * Modul im Artikel auf Anzahl und Position festlegen
 
 
