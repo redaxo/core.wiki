@@ -1,6 +1,6 @@
 Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung http://help.github.com/forking/
 
-Weitere Infos auf [[Pages]]
+Weitere Infos auf [[_pages]]
 
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
