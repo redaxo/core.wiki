@@ -5,6 +5,7 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
+* Bessere Fehlermeldungen wenn Code mit eval ausgeführt wird (wenn möglich soll der Programmierer eines Moduls/Tempaltes/xxx nicht merken dass wir eval() nutzen, sondern ihm sollte eine Fehlermeldung mit Zeilennummer zu seinem Code bekommen)
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * Datenbank handling umstellen auf PDO, http://php.net/pdo
 * Abhängigkeiten auflösen
