@@ -14,6 +14,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** ==rex_ooMedia::_getExtension() im Image Manager (rex_image)==
 ** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import)
 ** rex_ooArticle in rex_getUrl() (rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?))
+** rex_article in index_fe.inc.php
 * Lastchanges alle Aenderungen nachtragen
 * Datenbankstruktur
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
@@ -25,6 +26,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 ** rex_file → rex_media, rex_file_category → rex_media_category
+** files-Ordner in Addons in media umbenennen, da er jetzt nach redaxo_media verschoben wird. ?
 * Addon Ladereihenfolge
 ** geht verloren, wenn neue Addons hinzukommen
 ** compat Addon muss standardmäßig ganz oben stehen
