@@ -35,10 +35,10 @@ Weitere Wiki-Infos auf [[_pages]]
 * Sprachschlüssel in Addons verschieben
 * lib Ordner nutzen (image manager, phpmailer)
 * Magic quotes Problematik
+* Strukturfunktionen von Inhaltsfunktionen trennen?
 
 
 *Erledigt*
-* Strukturfunktionen von Inhaltsfunktionen trennen (markus)
 * rex_config verwenden (statt DYN-Bereiche) (gregor) _Offen: phpmailer_
 * rexConfig (markus)
 * Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
