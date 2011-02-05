@@ -33,12 +33,12 @@ Weitere Wiki-Infos auf [[_pages]]
 * compat addon
 ** Bei Installation symlink von /layout nach /core/layout erstellen, dann sind die top.php/bottom.php weiterhin unter $REX['INCLUDE_PATH'].'/layout/top.php' erreichbar... ?
 * Sprachschlüssel in Addons verschieben
-* lib Ordner nutzen (image manager, phpmailer)
 * Magic quotes Problematik
 * Strukturfunktionen von Inhaltsfunktionen trennen?
 
 
 *Erledigt*
+* lib Ordner nutzen (image manager, phpmailer) (markus)
 * rex_config verwenden (statt DYN-Bereiche) (gregor) _Offen: phpmailer_
 * rexConfig (markus)
 * Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
