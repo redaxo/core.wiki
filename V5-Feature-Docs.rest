@@ -19,7 +19,7 @@ be_dashboard:
   requires:
     redaxo:
       version: '5.0'
-    php-extension:
+    php-extensions:
       - session
       - pcre
     addons:
