@@ -4,8 +4,9 @@ not yet confirmed
 
 * /media/  -- uploaded media
 
-* /redaxo_media/addons/addonname/ -- public help files of addon
-* /redaxo_media/addons/addonname/plugins/pluginname/ -- public help files of plugin
+* /assets/ -- public help files
+* /assets/addons/addonname/ -- public help files of addon
+* /assets/addons/addonname/plugins/pluginname/ -- public help files of plugin
 
 * /redaxo/index.php -- entry point backend							
 
@@ -20,7 +21,7 @@ not yet confirmed
 * /redaxo/include/src/5.0/addons/addonname/
 * /redaxo/include/src/5.0/addons/addonname/pages/ -- pages of addon
 * /redaxo/include/src/5.0/addons/addonname/lib/ -- classes, lib with autoloaded function
-* /redaxo/include/src/5.0/addons/addonname/media/ -- public help files, will be copied to public folder
+* /redaxo/include/src/5.0/addons/addonname/assets/ -- public help files, will be copied to public folder
 * /redaxo/include/src/5.0/addons/addonname/(in/un)stall.(sql/php)
 * /redaxo/include/src/5.0/addons/addonname/config.inc.php
 * /redaxo/include/src/5.0/addons/addonname/package.yml -- definitions of addon like version, author, pages
