@@ -8,13 +8,12 @@ not yet confirmed
 * /assets/addons/addonname/ -- public help files of addon
 * /assets/addons/addonname/plugins/pluginname/ -- public help files of plugin
 
+* /redaxo/ -- secure folder . no access from website except index.php
 * /redaxo/index.php -- entry point backend							
 
-* /redaxo/src/ -- secure folder . no access from website
-
-* /redaxo/src/generated/ -- caching files
-* /redaxo/src/data/ -- private help files
-* /redaxo/src/data/addons/addonname/ -- private help/backup files of "addonname"
+* /redaxo/generated/ -- caching files
+* /redaxo/data/ -- private help files
+* /redaxo/data/addons/addonname/ -- private help/backup files of "addonname"
 
 * /redaxo/src/5.0/
 * /redaxo/src/5.0/core/ -- libs, pages of 
