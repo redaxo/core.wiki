@@ -1,4 +1,4 @@
-finally confirmed.
+structure finally confirmed. rex_path in discussion.
 
 | / | | rex_path::frontend($relative = false) |
 | /index.php | entry point frontend | |
