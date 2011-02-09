@@ -45,7 +45,6 @@ not yet confirmed . will be automatically confirmed at Wed. 02(m)-09(d)-2011 - 1
 
 * /redaxo/generated/ -- caching files
 * /redaxo/data/ -- core data
-* /redaxo/backup/ -- backup data
 * /redaxo/data/addons/addonname/  -- addon data
 
 * /redaxo/src/5.0/
