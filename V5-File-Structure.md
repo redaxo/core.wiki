@@ -54,8 +54,7 @@ not yet confirmed . will be automatically confirmed at Wed. 02(m)-09(d)-2011 - 1
 * /redaxo/src/5.0/addons/addonname/
 * /redaxo/src/5.0/addons/addonname/pages/ -- pages of addon
 * /redaxo/src/5.0/addons/addonname/lib/ -- classes, lib with autoloaded function
-* /redaxo/src/5.0/addons/addonname/public/ -- public help files, will be copied to public folder
-* /redaxo/src/5.0/addons/addonname/private/ -- private help files, will be copied to private folder
+* /redaxo/src/5.0/addons/addonname/media/
 * /redaxo/src/5.0/addons/addonname/(in/un)stall.(sql/php)
 * /redaxo/src/5.0/addons/addonname/config.inc.php
 * /redaxo/src/5.0/addons/addonname/package.yml -- definitions of addon like version, author, pages
