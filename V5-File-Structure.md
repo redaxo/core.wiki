@@ -1,4 +1,4 @@
-not yet confirmed . will be automatically confirmed at Wed. 02(m)-09(d)-2011 - 11:30 am
+finally confirmed.
 
 * /index.php -- entry point frontend
 
