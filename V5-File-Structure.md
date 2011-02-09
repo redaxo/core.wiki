@@ -36,9 +36,9 @@ not yet confirmed . will be automatically confirmed at Wed. 02(m)-09(d)-2011 - 1
 
 * /media/  -- uploaded media
 
-* /backend_media/ -- public help files
-* /backend_media/addons/addonname/ -- public help files of addon
-* /backend_media/addons/addonname/plugins/pluginname/ -- public help files of plugin
+* /backend_media/ 
+* /backend_media/addons/addonname/ 
+* /backend_media/addons/addonname/plugins/pluginname/
 
 * /redaxo/ -- secure folder . no access from website except index.php
 * /redaxo/index.php -- entry point backend							
