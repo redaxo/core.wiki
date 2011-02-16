@@ -5,11 +5,10 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
-* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei)
-* $REX mit Objekt und ArrayAccess evaluieren
+* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei) (markus)
 * Bessere Fehlermeldungen wenn Code mit eval ausgeführt wird (wenn möglich soll der Programmierer eines Moduls/Tempaltes/xxx nicht merken dass wir eval() nutzen, sondern ihm sollte eine Fehlermeldung mit Zeilennummer zu seinem Code bekommen)
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
-* Datenbank handling umstellen auf PDO, http://php.net/pdo
+* Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
