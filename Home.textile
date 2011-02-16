@@ -28,7 +28,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 ** rex_file → rex_media, rex_file_category → rex_media_category
-** files-Ordner in Addons in media umbenennen, da er jetzt nach redaxo_media verschoben wird. ?
 * Addon Ladereihenfolge
 ** geht verloren, wenn neue Addons hinzukommen
 ** compat Addon muss standardmäßig ganz oben stehen
