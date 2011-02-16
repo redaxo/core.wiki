@@ -41,7 +41,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 * lib Ordner nutzen (image manager, phpmailer) (markus)
-* rex_config verwenden (statt DYN-Bereiche) (gregor) _Offen: phpmailer_
+* rex_config verwenden (statt DYN-Bereiche) (gregor)
 * rexConfig (markus)
 * Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
 * Setup 
