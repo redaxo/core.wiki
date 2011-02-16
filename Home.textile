@@ -31,8 +31,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Addon Ladereihenfolge
 ** geht verloren, wenn neue Addons hinzukommen
 ** compat Addon muss standardmäßig ganz oben stehen
-* compat addon
-** Bei Installation symlink von /layout nach /core/layout erstellen, dann sind die top.php/bottom.php weiterhin unter $REX['INCLUDE_PATH'].'/layout/top.php' erreichbar... ?
 * Sprachschlüssel in Addons verschieben
 * Magic quotes Problematik
 * Strukturfunktionen von Inhaltsfunktionen trennen?
