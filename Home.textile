@@ -6,10 +6,9 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 * REXVARS einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
-* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei)
-* $REX mit Objekt und ArrayAccess evaluieren
+* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei) (markus)
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
-* Datenbank handling umstellen auf PDO, http://php.net/pdo
+* Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
