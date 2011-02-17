@@ -26,7 +26,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
-** rex_file → rex_media, rex_file_category → rex_media_category
 * Addon Ladereihenfolge
 ** geht verloren, wenn neue Addons hinzukommen
 ** compat Addon muss standardmäßig ganz oben stehen
@@ -48,6 +47,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben (markus)
 * Klassen in PHP5 Syntax ueberfuehren (gregor)
 * Umbennenungen
+** rex_file → rex_media, rex_file_category → rex_media_category (gregor)
 ** OOArticle, OOAddon etc. → rex_ooArticle, rex_ooAddon etc. (gregor)
 ** $REX[‘VF’] → $REX[‘VERSION_FOLDER’] (gregor)
 ** i18n → rex_i18n, $I18N → $REX[‘I18N’] (gregor)
