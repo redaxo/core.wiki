@@ -6,7 +6,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 * REXVARS einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
-* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei) (markus)
+* fragmente verwendung und api vollenden
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
 * Abhängigkeiten auflösen
@@ -35,6 +35,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 
 *Erledigt*
+* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei) (markus)
 * Bessere Fehlermeldungen wenn Code mit eval ausgeführt wird (wenn möglich soll der Programmierer eines Moduls/Tempaltes/xxx nicht merken dass wir eval() nutzen, sondern ihm sollte eine Fehlermeldung mit Zeilennummer zu seinem Code bekommen) -> rex_variableStream (gregor)
 * lib Ordner nutzen (image manager, phpmailer) (markus)
 * rex_config verwenden (statt DYN-Bereiche) (gregor)
