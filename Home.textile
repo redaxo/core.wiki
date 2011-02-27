@@ -34,7 +34,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** geht verloren, wenn neue Addons hinzukommen
 ** compat Addon muss standardmäßig ganz oben stehen
 * Sprachschlüssel in Addons verschieben
-* Magic quotes Problematik
+* Magic quotes Problematik (markus)
 * Strukturfunktionen von Inhaltsfunktionen trennen?
 
 
