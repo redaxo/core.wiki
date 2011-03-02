@@ -5,6 +5,11 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
+* config-Ordner auflösen 
+** DB-Settings außerhalb des Versionsordners lagern
+** clang.inc.php in den generated-Ordner verschieben
+** Rest über rex_core_config speichern
+* DB-Tabellen der Addons bei Addon-Installation erstellen (nicht bei REX-Installation)
 * Iterator in rex_sql implementieren, rex_sql::__get() als Alias für getValue()
 * REXVARS einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 * fragmente verwendung und api vollenden
