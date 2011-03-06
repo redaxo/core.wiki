@@ -5,6 +5,7 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
+* attribute in der DB mit JSON statt php serialize speichern
 * config-Ordner auflösen 
 ** DB-Settings außerhalb des Versionsordners lagern
 ** clang.inc.php in den generated-Ordner verschieben
