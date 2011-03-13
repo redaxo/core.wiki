@@ -25,7 +25,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Lastchanges alle Aenderungen nachtragen
 * Datenbankstruktur
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
-** slice tabelle als nested set (-> all. Nested set API erstellen)
+** slice tabelle mit prior statt linked-list (markus)
 * Setup 
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
