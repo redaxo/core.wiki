@@ -22,6 +22,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import)
 ** rex_ooArticle in rex_getUrl() (rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?))
 ** rex_article in index_fe.inc.php
+** rex_article in rex_addClang() und rex_deleteClang()
 * Lastchanges alle Aenderungen nachtragen
 * Datenbankstruktur
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
