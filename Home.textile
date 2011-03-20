@@ -5,7 +5,6 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
-* attribute in der DB mit JSON statt php serialize speichern
 * config-Ordner auflösen 
 ** DB-Settings außerhalb des Versionsordners lagern
 ** Rest über rex_core_config speichern
@@ -38,6 +37,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 
 *Erledigt*
+* attribute in der DB mit JSON statt php serialize speichern (gregor)
 * config-Ordner auflösen 
 ** clang.inc.php in den generated-Ordner verschieben (gregor)
 ** addon/plugin config über rex_config speichern (gregor)
