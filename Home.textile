@@ -6,8 +6,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 * config-Ordner auflösen 
-** DB-Settings außerhalb des Versionsordners lagern
-** Rest über rex_core_config speichern
+** configs über rex_core_config speichern
 * Iterator in rex_sql implementieren, (rex_sql::__get() als Alias für getValue(), hmmmm?)
 * REXVARS einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 * fragmente verwendung und api vollenden
@@ -39,6 +38,7 @@ Weitere Wiki-Infos auf [[_pages]]
 *Erledigt*
 * attribute in der DB mit JSON statt php serialize speichern (gregor)
 * config-Ordner auflösen 
+** DB-Settings außerhalb des Versionsordners lagern (gregor)
 ** clang.inc.php in den generated-Ordner verschieben (gregor)
 ** addon/plugin config über rex_config speichern (gregor)
 * DB-Tabellen der Addons bei Addon-Installation erstellen (nicht bei REX-Installation) (gregor)
