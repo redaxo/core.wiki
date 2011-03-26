@@ -5,13 +5,13 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
+* generate funktionen in eigene klasse verlagern
 * config-Ordner auflösen 
 ** configs über rex_core_config speichern
 * Iterator in rex_sql implementieren, (rex_sql::__get() als Alias für getValue(), hmmmm?)
 * REXVARS einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 * fragmente verwendung und api vollenden
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
-* Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
@@ -36,6 +36,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 
 *Erledigt*
+* Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
 * Abhängigkeiten auflösen
 ** ==rex_ooMedia::_getExtension() im Image Manager (rex_image)== (gregor)
 ** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import) (gregor)
