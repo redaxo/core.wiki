@@ -15,6 +15,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
 ** in der Callback sollten alle params zur Vergügung stehen (Bspl. REX_ARTICLE, id, ctype, field fehlen)
+** In PHP möglich machen
 * fragmente verwendung und api vollenden
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * Abhängigkeiten auflösen
