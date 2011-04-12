@@ -11,7 +11,10 @@ Weitere Wiki-Infos auf [[_pages]]
 * funktionen in eigene klasse verlagern (markus)
 * config-Ordner auflösen 
 ** configs über rex_core_config speichern
-* REXVARS einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
+* REX_VARS
+** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
+** sinnvolle Erweiterungen
+** in der Callback sollten alle params zur Vergügung stehen (Bspl. REX_ARTICLE, id, ctype, field fehlen)
 * fragmente verwendung und api vollenden
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * Abhängigkeiten auflösen
