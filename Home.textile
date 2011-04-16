@@ -5,10 +5,10 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Naechste Schritte*
-* rex_var verwendet intern noch serialize, besser mit json
+* rex_var verwendet intern noch serialize, besser mit json (markus)
 * Ueberall prepared-statements verwenden
 * magic getter für rex_sql? (__get() als Alias für getValue())
-* funktionen in eigene klasse verlagern (markus)
+* api funktionen in eigene klasse verlagern (markus)
 * config-Ordner auflösen 
 ** configs über rex_core_config speichern
 * REX_VARS
