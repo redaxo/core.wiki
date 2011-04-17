@@ -6,6 +6,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 * Ueberall prepared-statements verwenden
+* rex_tabindex() entfernen
 * magic getter für rex_sql? (__get() als Alias für getValue())
 * api funktionen in eigene klasse verlagern (markus)
 * config-Ordner auflösen 
