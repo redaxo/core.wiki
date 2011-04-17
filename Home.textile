@@ -38,7 +38,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * compat Addon muss in Ladereihenfolge ganz oben stehen
 * Magic quotes Problematik (markus)
-* Strukturfunktionen von Inhaltsfunktionen trennen?
+* Strukturfunktionen von Inhaltsfunktionen trennen? (ja, nur optisch)
 
 
 *Erledigt*
