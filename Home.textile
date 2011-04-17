@@ -13,7 +13,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * REX_VARS
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
-** in der Callback sollten alle params zur Vergügung stehen (Bspl. REX_ARTICLE, id, ctype, field fehlen) (markus)
 ** In PHP möglich machen
 * fragmente verwendung und api vollenden
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
@@ -42,7 +41,9 @@ Weitere Wiki-Infos auf [[_pages]]
 
 
 *Erledigt*
-* rex_var verwendet intern noch serialize, besser mit json (markus)
+* REX_VARS
+** in der Callback sollten alle params zur Vergügung stehen (Bspl. REX_ARTICLE, id, ctype, field fehlen) (markus)
+** rex_var verwendet intern noch serialize, besser mit json (markus)
 * Iterator in rex_sql implementieren (markus)
 * Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
 * Abhängigkeiten auflösen
