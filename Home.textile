@@ -4,6 +4,9 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
+*Zur Diskussion*
+* Medienpool mit Mountpoints, statt aktuellem Aufbau?
+
 *Naechste Schritte*
 * Ueberall prepared-statements verwenden
 * rex_sql: method chaining für setWhere(), setValue() etc. (markus)
