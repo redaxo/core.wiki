@@ -6,6 +6,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Zur Diskussion*
 * Medienpool mit Mountpoints, statt aktuellem Aufbau?
+* In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
 
 *Naechste Schritte*
 * Ueberall prepared-statements verwenden
