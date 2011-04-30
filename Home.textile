@@ -7,6 +7,7 @@ Weitere Wiki-Infos auf [[_pages]]
 *Zur Diskussion*
 * Medienpool mit Mountpoints, statt aktuellem Aufbau?
 * In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
+* Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 
 *Naechste Schritte*
 * Ueberall prepared-statements verwenden
@@ -21,7 +22,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** sinnvolle Erweiterungen
 ** In PHP möglich machen
 * fragmente verwendung und api vollenden
-* Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
