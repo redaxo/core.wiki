@@ -8,12 +8,10 @@ Weitere Wiki-Infos auf [[_pages]]
 * Medienpool mit Mountpoints, statt aktuellem Aufbau?
 * In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
+* magic getter für rex_sql? (__get() als Alias für getValue())
 
 *Naechste Schritte*
 * Ueberall prepared-statements verwenden
-* rex_sql: method chaining für setWhere(), setValue() etc. (markus)
-* rex_tabindex() entfernen
-* magic getter für rex_sql? (__get() als Alias für getValue())
 * api funktionen in eigene klasse verlagern (markus)
 * config-Ordner auflösen 
 ** configs über rex_core_config speichern
@@ -34,7 +32,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Lastchanges alle Aenderungen nachtragen
 * Datenbankstruktur
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
-** slice tabelle mit prior statt linked-list (markus)
 * Setup 
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
@@ -47,6 +44,10 @@ Weitere Wiki-Infos auf [[_pages]]
 
 
 *Erledigt*
+* Datenbankstruktur
+** slice tabelle mit prior statt linked-list (markus)
+* rex_sql: method chaining für setWhere(), setValue() etc. (markus)
+* rex_tabindex() entfernen (markus)
 * REX_VARS
 ** in der Callback sollten alle params zur Vergügung stehen (Bspl. REX_ARTICLE, id, ctype, field fehlen) (markus)
 ** rex_var verwendet intern noch serialize, besser mit json (markus)
