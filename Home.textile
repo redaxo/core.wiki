@@ -41,12 +41,12 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
-* compat Addon muss in Ladereihenfolge ganz oben stehen
 * Magic quotes Problematik (markus)
 * Strukturfunktionen von Inhaltsfunktionen trennen? (ja, nur optisch)
 
 
 *Erledigt*
+* compat Addon muss in Ladereihenfolge ganz oben stehen (gregor)
 * Datenbankstruktur
 ** slice tabelle mit prior statt linked-list (markus)
 * rex_sql: method chaining für setWhere(), setValue() etc. (markus)
