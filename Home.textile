@@ -22,7 +22,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
 ** In PHP möglich machen
-* fragmente verwendung und api vollenden
+* fragmente verwendung (thomas) und api vollenden (markus)
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
