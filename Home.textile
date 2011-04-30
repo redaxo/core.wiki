@@ -1,4 +1,7 @@
-Wer einen Bugfix beisteuern will: Hier gehts zur Anleitung [[http://help.github.com/forking/]]
+Arbeiten mit Github:
+[[http://help.github.com/forking/]]
+[[https://github.com/blog/844-forking-with-the-edit-button]]
+[[https://github.com/blog/843-the-merge-button]]
 
 Weitere Wiki-Infos auf [[_pages]]
 
