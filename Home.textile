@@ -15,6 +15,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Medienpool: html5 upload mit drag&drop
 
 *Naechste Schritte*
+* generated article-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
 * api funktionen in eigene klasse verlagern (markus)
 * config-Ordner auflösen 
