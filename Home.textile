@@ -16,6 +16,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Autom. Session Extend vor timeout, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
 * Zurück-Umleiten auf Seite vor Login Formular, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
 * Import/Export: Max-Upload-Size anzeigen
+* IE9
 
 *Naechste Schritte*
 * generated article/media-Data aus $Rex entfernen
