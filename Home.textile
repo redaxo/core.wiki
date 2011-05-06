@@ -20,6 +20,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
 
 *Naechste Schritte*
+* be_search auflösen
 * generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
 * api funktionen in eigene klasse verlagern (markus)
