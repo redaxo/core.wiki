@@ -1,3 +1,5 @@
+mehrzeilig zu einzeilig wg. zeilenfehlernummern
+
 ```php
 REX_VALUE[id=4 ifempty=REX_ARTICLE[]]
 ```
