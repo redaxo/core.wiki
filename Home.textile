@@ -107,4 +107,4 @@ Weitere Wiki-Infos auf [[_pages]]
 * Struktur mit plugins Content und Linkmap als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
-Todos REX Version 5, [[Todos v5]], [[V5 Feature-Docs]]
+Todos REX Version 5, [[Todos v5]], [[V5 Feature-Docs]], [[V5 Vars]]
