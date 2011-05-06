@@ -17,6 +17,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Zurück-Umleiten auf Seite vor Login Formular, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
 * Import/Export: Max-Upload-Size anzeigen
 * IE9
+* http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
 
 *Naechste Schritte*
 * generated article/media-Data aus $Rex entfernen
