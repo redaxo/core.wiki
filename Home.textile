@@ -19,6 +19,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * IE9
 * http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
 * XForm, EditMe, Community in den Core ? oder über install addon pushen ?
+* Umgang mit Userrechten - eine permission klassen erweiterbar über addons...
 
 *Naechste Schritte*
 
@@ -29,25 +30,30 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Viele kleine Dateien in ZIP noch packen
 ** einfacher pakete/classen erstellen. so dass man mehrere klassen hat und entsprechende tiny pakete zur verfügung stehen
 * Import - Export
-** Import/Export: Max-Upload-Size anzeigen
+** Max-Upload-Size anzeigen
 ** performance optimieren
 * image_manager -> media_manager
 ** image nicht per default, sondern auch z.B. pdf möglich machen
-** effects erweitern um download, callback func, perms be
+** effects erweitern um download, callbackfuncs, perms be
+** cache control optional einbauen
+** plugins erlauben und vorbereiten
 * structure
 ** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
 ** ein und ausklappbar
+* REXSeo / jandeluxe
+** mehrsprachigkeit beachten
+** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
 * MetaInfo
 ** Callback um z.b. sprachunab. metafields zu erreichen
 * Medienpool 
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
-* Module
-** 
+* mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen
 * design vom ralph einbauen, als basis
 ** medien/kategorieauwahl, blockauswahl statt select als css
 * Sprachabhängige rex_form
+* umgang mit utf8 - alle lokalen dumps mit utf-8 versehen, keine warning wenn datenbank nicht default utf8, addons von anderen muessen sich selbst um uft8 kümmern
 * be_search auflösen
 * generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
@@ -57,6 +63,8 @@ Weitere Wiki-Infos auf [[_pages]]
 * REX_VARS
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
+*** REX_MEDIA, output="urlonly,height,width" field="name"
+*** REX_CATEGORY[field="parent.id" fields="kids"]
 ** In PHP möglich machen
 * fragmente verwendung (thomas) und api vollenden (markus)
 * Abhängigkeiten auflösen
