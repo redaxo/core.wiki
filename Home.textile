@@ -23,7 +23,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * TinyMce / Andreas
 ** Viele kleine Dateien in ZIP noch packen
 ** einfacher pakete/classen erstellen. so dass man mehrere klassen hat und entsprechende tiny pakete zur verfügung stehen
-* Import - Export
+* Import - Export / Robert
 ** Max-Upload-Size anzeigen
 ** performance optimieren
 ** mit den neuen methoden von rex verwenden
