@@ -14,12 +14,12 @@ Weitere Wiki-Infos auf [[_pages]]
 * In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * magic getter für rex_sql? (__get() als Alias für getValue())
-* Autom. Session Extend vor timeout, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
 * Zurück-Umleiten auf Seite vor Login Formular, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
 * IE9
 * http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
 * XForm, EditMe, Community in den Core ? oder über install addon pushen ?
 * Umgang mit Userrechten - eine permission klassen erweiterbar über addons...
+* AddOnVerwaltung optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
 
 *Naechste Schritte*
 
@@ -40,6 +40,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * structure
 ** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
 ** ein und ausklappbar
+** prios der artikel und kategorien in den sprachen identisch
 * REXSeo / jandeluxe
 ** mehrsprachigkeit beachten
 ** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
@@ -48,8 +49,12 @@ Weitere Wiki-Infos auf [[_pages]]
 * Medienpool 
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
+** medien sortierbar nach name und tablehead feldern
+** blaettern bereits vorhanden ?
+* benutzerverwaltung
+** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
-* login, eingeloggt bleiben, mit checkbox einbauen
+* login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
 * design vom ralph einbauen, als basis
 ** medien/kategorieauwahl, blockauswahl statt select als css
 * Sprachabhängige rex_form
