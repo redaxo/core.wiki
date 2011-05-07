@@ -8,10 +8,6 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Zur Diskussion*
-* MetaInfo Callback um z.b. sprachunab. metafields zu erreichen
-* Sprachabhängige rex_form
-* Medienpool mit nativer Sprachunterscheidung
-* Medienpool mit Mountpoints, statt aktuellem Aufbau?
 * In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * magic getter für rex_sql? (__get() als Alias für getValue())
@@ -23,6 +19,11 @@ Weitere Wiki-Infos auf [[_pages]]
 * http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
 
 *Naechste Schritte*
+* MetaInfo Callback um z.b. sprachunab. metafields zu erreichen
+* Sprachabhängige rex_form
+* Medienpool 
+** mit nativer Sprachunterscheidung
+** mit Mountpoints, statt aktuellem Aufbau?
 * be_search auflösen
 * generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
