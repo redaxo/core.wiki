@@ -20,6 +20,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * XForm, EditMe, Community in den Core ? oder über install addon pushen ?
 * Umgang mit Userrechten - eine permission klassen erweiterbar über addons...
 * AddOnVerwaltung optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
+* jquery ui oder jquery mobile als standard einsetzen
 
 *Naechste Schritte*
 
@@ -41,6 +42,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
 ** ein und ausklappbar
 ** prios der artikel und kategorien in den sprachen identisch
+** aktionsreiten neben metainfo, für funktionen wie kopieren, verschieben, zum startartikel machen
 * REXSeo / jandeluxe
 ** mehrsprachigkeit beachten
 ** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
@@ -53,6 +55,11 @@ Weitere Wiki-Infos auf [[_pages]]
 ** blaettern bereits vorhanden ?
 * benutzerverwaltung
 ** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
+* dashboard
+** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
+* textile
+** markitup integrieren, so dass man verschiedene klassen hat, die man verwenden kann und die einfach integrieren kann
+
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
 * design vom ralph einbauen, als basis
