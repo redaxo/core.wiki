@@ -7,24 +7,47 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
+*Später*
+* Medienpool: html5 upload mit drag&drop
+
 *Zur Diskussion*
 * In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
 * magic getter für rex_sql? (__get() als Alias für getValue())
-* Medienpool: html5 upload mit drag&drop
 * Autom. Session Extend vor timeout, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
 * Zurück-Umleiten auf Seite vor Login Formular, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
-* Import/Export: Max-Upload-Size anzeigen
 * IE9
 * http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
+* XForm, EditMe, Community in den Core ? oder über install addon pushen ?
 
 *Naechste Schritte*
+
+* XOutputfilter / Andreas
+** Funktion zum ersetzen hinzufügen
+** abspecken, keine backendersetzungen
+* TinyMce / Andreas
+** Viele kleine Dateien in ZIP noch packen
+** einfacher pakete/classen erstellen. so dass man mehrere klassen hat und entsprechende tiny pakete zur verfügung stehen
+* Import - Export
+** Import/Export: Max-Upload-Size anzeigen
+** performance optimieren
+* image_manager -> media_manager
+** image nicht per default, sondern auch z.B. pdf möglich machen
+** effects erweitern um download, callback func, perms be
+* structure
+** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
+** ein und ausklappbar
 * MetaInfo
 ** Callback um z.b. sprachunab. metafields zu erreichen
-* Sprachabhängige rex_form
 * Medienpool 
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
+* Module
+** 
+* login, eingeloggt bleiben, mit checkbox einbauen
+* design vom ralph einbauen, als basis
+** medien/kategorieauwahl, blockauswahl statt select als css
+* Sprachabhängige rex_form
 * be_search auflösen
 * generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
@@ -52,11 +75,15 @@ Weitere Wiki-Infos auf [[_pages]]
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
 ** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
+** default config, wenn keine DB Verbindung existiert. quasi als fallback bei fehlern
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Magic quotes Problematik (markus)
 * Strukturfunktionen von Inhaltsfunktionen trennen? (ja, nur optisch)
-
+* rex_navigation
+** mit festen ids als array übergebbar / optional, -> setCategoryIdsasArray(array());
+** EP einbauen um einzelne Eintraege ändern zu können, permabhaengig, extraklassen anhaengbar
+* FavIcon
 
 *Erledigt*
 * compat Addon muss in Ladereihenfolge ganz oben stehen (gregor)
