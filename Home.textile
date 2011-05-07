@@ -8,8 +8,9 @@ Weitere Wiki-Infos auf [[_pages]]
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
 *Zur Diskussion*
+* MetaInfo Callback um z.b. sprachunab. metafields zu erreichen
 * Sprachabhängige rex_form
-* Medienpool: sprachabhängige metafields
+* Medienpool mit nativer Sprachunterscheidung
 * Medienpool mit Mountpoints, statt aktuellem Aufbau?
 * In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
 * Eigenstaendige NestedSet API (markus, in separatem Github Repos)
