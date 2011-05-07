@@ -19,7 +19,8 @@ Weitere Wiki-Infos auf [[_pages]]
 * http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
 
 *Naechste Schritte*
-* MetaInfo Callback um z.b. sprachunab. metafields zu erreichen
+* MetaInfo
+** Callback um z.b. sprachunab. metafields zu erreichen
 * Sprachabhängige rex_form
 * Medienpool 
 ** mit nativer Sprachunterscheidung
