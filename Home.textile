@@ -7,25 +7,18 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
 
-*Später*
+*(vielleicht) später*
 * Medienpool: html5 upload mit drag&drop
+* magic getter für rex_sql? (__get() als Alias für getValue())
+* Datenbankstruktur
+** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
 
 *Zur Diskussion*
-* In welcher Form charset Angabe in "CREATE TABLE"-Statements (automatisch, manuell)?
-* Eigenstaendige NestedSet API (markus, in separatem Github Repos)
-* magic getter für rex_sql? (__get() als Alias für getValue())
-* Zurück-Umleiten auf Seite vor Login Formular, http://www.redaxo.org/de/forum/wunschliste-f5/weiterleitung-nach-login-t16506.html
-* IE9
-* http://www.redaxo.org/de/forum/wunschliste-f5/wunsche-fur-redaxo-5-t16725.html
-* XForm, EditMe, Community in den Core ? oder über install addon pushen ?
-* Umgang mit Userrechten - eine permission klassen erweiterbar über addons...
-* AddOnVerwaltung optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
 * jquery ui oder jquery mobile als standard einsetzen
 
 *Naechste Schritte*
 
 * XOutputfilter / Andreas
-** Funktion zum ersetzen hinzufügen
 ** abspecken, keine backendersetzungen
 * TinyMce / Andreas
 ** Viele kleine Dateien in ZIP noch packen
@@ -33,6 +26,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * Import - Export
 ** Max-Upload-Size anzeigen
 ** performance optimieren
+** mit den neuen methoden von rex verwenden
 * image_manager -> media_manager
 ** image nicht per default, sondern auch z.B. pdf möglich machen
 ** effects erweitern um download, callbackfuncs, perms be
@@ -42,7 +36,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
 ** ein und ausklappbar
 ** prios der artikel und kategorien in den sprachen identisch
-** aktionsreiten neben metainfo, für funktionen wie kopieren, verschieben, zum startartikel machen
 * REXSeo / jandeluxe
 ** mehrsprachigkeit beachten
 ** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
@@ -52,13 +45,19 @@ Weitere Wiki-Infos auf [[_pages]]
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
 ** medien sortierbar nach name und tablehead feldern
-** blaettern bereits vorhanden ?
+** blaettern einbauen
 * benutzerverwaltung
 ** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
+** Umgang mit Userrechten - eine permission klasse erweiterbar über addons...
 * dashboard
 ** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
 * textile
 ** markitup integrieren, so dass man verschiedene klassen hat, die man verwenden kann und die einfach integrieren kann
+* addon
+** optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
+* InstallAddon
+** für AddOns und PlugIns
+** Update des Cores einbauen, + nachricht
 
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
@@ -72,11 +71,13 @@ Weitere Wiki-Infos auf [[_pages]]
 * api funktionen in eigene klasse verlagern (markus)
 * config-Ordner auflösen 
 ** configs über rex_core_config speichern
+** master.inc in yml
 * REX_VARS
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
 *** REX_MEDIA, output="urlonly,height,width" field="name"
 *** REX_CATEGORY[field="parent.id" fields="kids"]
+*** ...
 ** In PHP möglich machen
 * fragmente verwendung (thomas) und api vollenden (markus)
 * Abhängigkeiten auflösen
@@ -89,21 +90,22 @@ Weitere Wiki-Infos auf [[_pages]]
 ** rex_ooArticle/Category in _rex_cast_var()
 ** rex_ooMedia in rex_formatter
 * Lastchanges alle Aenderungen nachtragen
-* Datenbankstruktur
-** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
-* Setup 
+* Setup
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
-** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
 ** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
 ** default config, wenn keine DB Verbindung existiert. quasi als fallback bei fehlern
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Magic quotes Problematik (markus)
-* Strukturfunktionen von Inhaltsfunktionen trennen? (ja, nur optisch)
+* rex_request/post .. lassen aber auf klasse umleiten
+* Strukturfunktionen von Inhaltsfunktionen trennen?
 * rex_navigation
 ** mit festen ids als array übergebbar / optional, -> setCategoryIdsasArray(array());
 ** EP einbauen um einzelne Eintraege ändern zu können, permabhaengig, extraklassen anhaengbar
 * FavIcon
+
+* Updates von alter Version als AddOn.
+** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
 
 *Erledigt*
 * compat Addon muss in Ladereihenfolge ganz oben stehen (gregor)
