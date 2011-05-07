@@ -40,7 +40,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** mehrsprachigkeit beachten
 ** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
 * MetaInfo
-** Callback um z.b. sprachunab. metafields zu erreichen
+** Callback um z.b. sprachunab. metafields zu erreichen (markus)
 * Medienpool 
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
