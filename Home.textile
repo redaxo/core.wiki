@@ -59,6 +59,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** für AddOns und PlugIns
 ** Update des Cores einbauen, + nachricht
 
+* Startdateien ggf. umorganisieren (master.inc, functions.inc, packages.inc, ...)
 * devmode bei system einfuehren und dann libs nicht cachen etc.
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
@@ -70,9 +71,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
 * api funktionen in eigene klasse verlagern (markus)
-* config-Ordner auflösen 
-** configs über rex_core_config speichern
-** master.inc in yml
 * REX_VARS
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
@@ -107,10 +105,10 @@ Weitere Wiki-Infos auf [[_pages]]
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
 
 *Erledigt*
+
 * Abhängigkeiten auflösen
 ** rex_ooArticle in rex_getUrl()  (markus)
 ** rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?), falls ja, auch rex_redirect()  (markus)
-
 * compat Addon muss in Ladereihenfolge ganz oben stehen (gregor)
 * Datenbankstruktur
 ** slice tabelle mit prior statt linked-list (markus)
@@ -128,6 +126,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * config-Ordner auflösen 
 ** DB-Settings außerhalb des Versionsordners lagern (gregor)
 ** clang.inc.php in den generated-Ordner verschieben (gregor)
+** master.inc in yml (gregor)
 ** addon/plugin config über rex_config speichern (gregor)
 * DB-Tabellen der Addons bei Addon-Installation erstellen (nicht bei REX-Installation) (gregor)
 * Sprachschlüssel in Addons verschieben (gregor)
