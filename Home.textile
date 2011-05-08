@@ -23,11 +23,11 @@ Weitere Wiki-Infos auf [[_pages]]
 * TinyMce / Andreas
 ** Viele kleine Dateien in ZIP noch packen
 ** einfacher pakete/classen erstellen. so dass man mehrere klassen hat und entsprechende tiny pakete zur verfügung stehen
-* Import - Export / Robert
+* Import - Export (Robert)
 ** Max-Upload-Size anzeigen
 ** performance optimieren
 ** mit den neuen methoden von rex verwenden
-* image_manager -> media_manager
+* image_manager -> media_manager (jan)
 ** image nicht per default, sondern auch z.B. pdf möglich machen
 ** effects erweitern um download, callbackfuncs, perms be
 ** cache control optional einbauen
@@ -36,12 +36,12 @@ Weitere Wiki-Infos auf [[_pages]]
 ** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
 ** ein und ausklappbar
 ** prios der artikel und kategorien in den sprachen identisch
-* REXSeo / jandeluxe
+* REXSeo (jeandeluxe)
 ** mehrsprachigkeit beachten
 ** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
-* MetaInfo
-** Callback um z.b. sprachunab. metafields zu erreichen (markus)
-* Medienpool 
+* MetaInfo (markus)
+** Callback um z.b. sprachunab. metafields zu erreichen
+* Medienpool (jan)
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
 ** medien sortierbar nach name und tablehead feldern
@@ -51,7 +51,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Umgang mit Userrechten - eine permission klasse erweiterbar über addons...
 * dashboard
 ** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
-* textile
+* textile (jan)
 ** markitup integrieren, so dass man verschiedene klassen hat, die man verwenden kann und die einfach integrieren kann
 * addon
 ** optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
@@ -95,9 +95,9 @@ Weitere Wiki-Infos auf [[_pages]]
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Magic quotes Problematik (markus)
-* rex_request/post .. lassen aber auf klasse umleiten
+* rex_request/post .. lassen, aber auf klasse umleiten
 * Strukturfunktionen von Inhaltsfunktionen trennen?
-* rex_navigation
+* rex_navigation (jan)
 ** mit festen ids als array übergebbar / optional, -> setCategoryIdsasArray(array());
 ** EP einbauen um einzelne Eintraege ändern zu können, permabhaengig, extraklassen anhaengbar
 * FavIcon
