@@ -55,9 +55,10 @@ Weitere Wiki-Infos auf [[_pages]]
 ** markitup integrieren, so dass man verschiedene klassen hat, die man verwenden kann und die einfach integrieren kann
 * addon
 ** optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
-* InstallAddon
+* InstallAddon (jan)
 ** für AddOns und PlugIns
 ** Update des Cores einbauen, + nachricht
+** Sprachpaketsystem überlegen
 
 * prefix für exceptions angleichen (rex_)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...)
