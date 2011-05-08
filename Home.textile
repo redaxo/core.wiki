@@ -60,6 +60,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Update des Cores einbauen, + nachricht
 ** Sprachpaketsystem überlegen
 
+* subpages mit hasLayout=false ermöglichen
 * prefix für exceptions angleichen (rex_)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...)
 * devmode bei system einfuehren und dann libs nicht cachen etc.
