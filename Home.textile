@@ -95,7 +95,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Magic quotes Problematik (markus)
-* rex_request/post .. lassen, aber auf klasse umleiten
 * Strukturfunktionen von Inhaltsfunktionen trennen?
 * rex_navigation (jan)
 ** mit festen ids als array übergebbar / optional, -> setCategoryIdsasArray(array());
@@ -107,6 +106,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* rex_request/post .. lassen, aber auf klasse umleiten (gregor)
 * Abhängigkeiten auflösen
 ** rex_ooArticle in rex_getUrl()  (markus)
 ** rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?), falls ja, auch rex_redirect()  (markus)
