@@ -59,7 +59,8 @@ Weitere Wiki-Infos auf [[_pages]]
 ** für AddOns und PlugIns
 ** Update des Cores einbauen, + nachricht
 
-* Startdateien ggf. umorganisieren (master.inc, functions.inc, packages.inc, ...)
+* prefix für exceptions angleichen (rex_)
+* Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...)
 * devmode bei system einfuehren und dann libs nicht cachen etc.
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
