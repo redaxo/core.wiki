@@ -93,7 +93,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Setup
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
 ** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
-** keine Packages einbinden, nur unser Standardlayout (ggf. zu Beginn installieren)
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Magic quotes Problematik (markus)
@@ -108,6 +107,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* Setup: keine Packages einbinden, nur unser Standardlayout (ggf. zu Beginn installieren) (gregor)
 * rex_request/post .. lassen, aber auf klasse umleiten (gregor)
 * Abhängigkeiten auflösen
 ** rex_ooArticle in rex_getUrl()  (markus)
