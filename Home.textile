@@ -60,6 +60,9 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Update des Cores einbauen, + nachricht
 ** Sprachpaketsystem überlegen
 
+* rex_sql
+** Prepared Statements in Verbindung mit update(), insert() etc.
+** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
 * subpages mit hasLayout=false ermöglichen
 * prefix für exceptions angleichen (rex_)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...)
