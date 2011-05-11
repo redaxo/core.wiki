@@ -1,25 +1,26 @@
-structure finally confirmed. rex_path in discussion.
+structure finally confirmed.
 
-| / | | rex_path::frontend($file = '', $relative = false) |
-| /index.php | entry point frontend | rex_path::frontendController($params = '') |
-| /media/  | uploaded media | rex_path::media($file = '', $relative = false) |
-| /assets/ | public help files | rex_path::assets($file = '', $relative = false) |
-| /assets/addons/addonname/ | public help files of addon | rex_path::addonAssets($addon, $file = '', $relative = false) |
-| /assets/addons/addonname/plugins/pluginname/ | public help files of plugin | rex_path::pluginAssets($addon, $plugin, $file = '', $relative = false) |
-| /redaxo/ | secure folder . no access from website except index.php | rex_path::backend($file = '', $relative = false) |
-| /redaxo/index.php | entry point backend | rex_path::backendController($params = '') |
-| /redaxo/generated/ | caching files | rex_path::generated($file = '') |
-| /redaxo/data/ | private help files | rex_path::data($file = '') |
-| /redaxo/data/addons/addonname/ | private help/backup files of "addonname" | rex_path::addonData($addon, $file = '') |
-| /redaxo/data/addons/addonname/plugins/pluginname | private help/backup files of "pluginname" | rex_path::pluginData($addon, $plugin, $file = '') |
-| /redaxo/src/5.0/ | | rex_path::src($file = '') |
-| /redaxo/src/5.0/core/ | libs, pages of  | |
-| /redaxo/src/5.0/config/ | config files of current redaxo version  | |
-| /redaxo/src/5.0/addons/addonname/ | | rex_path::addon($addon, $file = '') |
+| / | | rex_path::frontend($file, $pathType) |
+| /index.php | entry point frontend | rex_path::frontendController($params) |
+| /media/  | uploaded media | rex_path::media($file, $pathType) |
+| /assets/ | public help files | rex_path::assets($file, $pathType) |
+| /assets/addons/addonname/ | public help files of addon | rex_path::addonAssets($addon, $file, $pathType) |
+| /assets/addons/addonname/plugins/pluginname/ | public help files of plugin | rex_path::pluginAssets($addon, $plugin, $file, $pathType) |
+| /redaxo/ | secure folder . no access from website except index.php | rex_path::backend($file, $pathType) |
+| /redaxo/index.php | entry point backend | rex_path::backendController($params) |
+| /redaxo/cache/ | caching files | rex_path::cache($file) |
+| /redaxo/data/ | private help files | rex_path::data($file) |
+| /redaxo/data/addons/addonname/ | private help/backup files of "addonname" | rex_path::addonData($addon, $file) |
+| /redaxo/data/addons/addonname/plugins/pluginname | private help/backup files of "pluginname" | rex_path::pluginData($addon, $plugin, $file) |
+| /redaxo/src/5.0/ | | rex_path::src($file) |
+| /redaxo/src/5.0/core/ | libs, pages of  | rex_path::core($file) |
+| /redaxo/src/5.0/addons/addonname/ | | rex_path::addon($addon, $file) |
 | /redaxo/src/5.0/addons/addonname/pages/ | pages of addon | |
 | /redaxo/src/5.0/addons/addonname/lib/ | classes, lib with autoloaded function | |
 | /redaxo/src/5.0/addons/addonname/assets/ | public help files, will be copied to public folder | |
 | /redaxo/src/5.0/addons/addonname/(un)install.(sql/php) | | |
 | /redaxo/src/5.0/addons/addonname/config.inc.php | | |
 | /redaxo/src/5.0/addons/addonname/package.yml | definitions of addon like version, author, pages | |
-| /redaxo/src/5.0/addons/addonname/plugins/pluginname | | rex_path::plugin($addon, $plugin, $file = '') |
+| /redaxo/src/5.0/addons/addonname/plugins/pluginname | | rex_path::plugin($addon, $plugin, $file) |
+
+$file, $params and $pathType are optional parameters. Possible path types are rex_path::ABSOLUTE (default) and rex_path::RELATIVE.
