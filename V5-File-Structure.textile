@@ -12,7 +12,8 @@ structure finally confirmed.
 | /redaxo/data/ | private help files | rex_path::data($file) |
 | /redaxo/data/addons/addonname/ | private help/backup files of "addonname" | rex_path::addonData($addon, $file) |
 | /redaxo/data/addons/addonname/plugins/pluginname | private help/backup files of "pluginname" | rex_path::pluginData($addon, $plugin, $file) |
-| /redaxo/src/5.0/ | | rex_path::src($file) |
+| /redaxo/src/ | | rex_path::src($file) |
+| /redaxo/src/5.0/ | | rex_path::version($file) |
 | /redaxo/src/5.0/core/ | libs, pages of  | rex_path::core($file) |
 | /redaxo/src/5.0/addons/addonname/ | | rex_path::addon($addon, $file) |
 | /redaxo/src/5.0/addons/addonname/pages/ | pages of addon | |
