@@ -64,7 +64,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Prepared Statements in Verbindung mit update(), insert() etc.
 ** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
 * subpages mit hasLayout=false ermöglichen
-* prefix für exceptions angleichen (rex_)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...)
 * devmode bei system einfuehren und dann libs nicht cachen etc.
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
@@ -110,6 +109,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* prefix für exceptions angleichen (rex_) (gregor)
 * Setup: keine Packages einbinden, nur unser Standardlayout (ggf. zu Beginn installieren) (gregor)
 * rex_request/post .. lassen, aber auf klasse umleiten (gregor)
 * Abhängigkeiten auflösen
