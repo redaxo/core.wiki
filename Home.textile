@@ -48,6 +48,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** mit Mountpoints, statt aktuellem Aufbau?
 ** medien sortierbar nach name und tablehead feldern
 ** blaettern einbauen
+** blocked_extensions evtl. erweitern
 * benutzerverwaltung
 ** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
 ** Umgang mit Userrechten - eine permission klasse erweiterbar über addons...
@@ -66,7 +67,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Prepared Statements in Verbindung mit update(), insert() etc.
 ** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
 * subpages mit hasLayout=false ermöglichen
-* Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...)
 * devmode bei system einfuehren und dann libs nicht cachen etc.
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
@@ -111,6 +111,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...) (gregor)
 * prefix für exceptions angleichen (rex_) (gregor)
 * Setup: keine Packages einbinden, nur unser Standardlayout (ggf. zu Beginn installieren) (gregor)
 * rex_request/post .. lassen, aber auf klasse umleiten (gregor)
