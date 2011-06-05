@@ -66,7 +66,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * rex_sql
 ** Prepared Statements in Verbindung mit update(), insert() etc.
 ** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
-* subpages mit hasLayout=false ermöglichen
 * devmode bei system einfuehren und dann libs nicht cachen etc.
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
 * login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
@@ -111,6 +110,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* subpages mit hasLayout=false ermöglichen (gregor)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...) (gregor)
 * prefix für exceptions angleichen (rex_) (gregor)
 * Setup: keine Packages einbinden, nur unser Standardlayout (ggf. zu Beginn installieren) (gregor)
