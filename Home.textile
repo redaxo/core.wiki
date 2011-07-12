@@ -18,7 +18,6 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 
-* magic quotes func. keys in arrays must be stripslashed
 * Salt bei Passwortgenerierung verwenden
 * letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'] entfernen (ooredaxo/article/category, rex_article) (markus)
 * XOutputfilter / Andreas
@@ -111,6 +110,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* magic quotes func. keys in arrays must be stripslashed (gregor)
 * subpages mit hasLayout=false ermöglichen (gregor)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...) (gregor)
 * prefix für exceptions angleichen (rex_) (gregor)
