@@ -20,7 +20,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 * generateCache - shutdown funktion wieder einbauen
 * Salt bei Passwortgenerierung verwenden
-* letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'] entfernen (ooredaxo/article/category, rex_article) (markus)
+* letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'],  entfernen (ooredaxo/article/category, rex_article) (markus)
 * XOutputfilter / Andreas
 ** abspecken, keine backendersetzungen
 * TinyMce / Andreas
@@ -52,7 +52,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** blocked_extensions evtl. erweitern
 * benutzerverwaltung
 ** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
-** Umgang mit Userrechten - eine permission klasse erweiterbar über addons...
+** Umgang mit Userrechten - eine permission klasse erweiterbar über addons..., $REX['PERM'][] loswerden
 * dashboard
 ** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
 * textile (jan)
