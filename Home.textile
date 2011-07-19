@@ -18,7 +18,8 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 
-* generateCache - shutdown funktion wieder einbauen
+* rex_flash_config - wie rex_config. nur ohne saveDB / generateCache - gilt einen request lang
+* generateCache - shutdown funktion wieder einbauen und prüfen
 * Salt bei Passwortgenerierung verwenden
 * letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'],  entfernen (ooredaxo/article/category, rex_article) (markus)
 * XOutputfilter / Andreas
