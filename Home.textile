@@ -14,12 +14,11 @@ Weitere Wiki-Infos auf [[_pages]]
 ** beliebig viele rex-values/links/medias, separate tabelle fuer die werte
 
 *Zur Diskussion*
-* jquery ui oder jquery mobile als standard einsetzen
 
 *Naechste Schritte*
 
-* rex_flash_config - wie rex_config. nur ohne saveDB / generateCache - gilt einen request lang
-* generateCache - shutdown funktion wieder einbauen und prüfen
+* jquery ui als standard einsetzen
+* shutdown exception problem. fehler werfen geht bei shutdown nicht. logger kann bei shutdown nichts mehr schreiben, da content bereits ausgeliefert worden ist.
 * Salt bei Passwortgenerierung verwenden
 * letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'],  entfernen (ooredaxo/article/category, rex_article) (markus)
 * XOutputfilter / Andreas
@@ -31,7 +30,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Max-Upload-Size anzeigen
 ** performance optimieren
 ** mit den neuen methoden von rex verwenden
-* image_manager -> media_manager (jan)
+* media_manager (jan)
 ** image nicht per default, sondern auch z.B. pdf möglich machen
 ** effects erweitern um download, callbackfuncs, perms be
 ** cache control optional einbauen
