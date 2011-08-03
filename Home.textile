@@ -73,7 +73,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * design vom ralph einbauen, als basis
 ** medien/kategorieauwahl, blockauswahl statt select als css
 * Sprachabhängige rex_form
-* umgang mit utf8 - alle lokalen dumps mit utf-8 versehen, keine warning wenn datenbank nicht default utf8, addons von anderen muessen sich selbst um uft8 kümmern
 * be_search auflösen
 * generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
@@ -110,6 +109,7 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* umgang mit utf8 - alle lokalen dumps mit utf-8 versehen, keine warning wenn datenbank nicht default utf8, addons von anderen muessen sich selbst um uft8 kümmern (gregor)
 * magic quotes func. keys in arrays must be stripslashed (gregor)
 * subpages mit hasLayout=false ermöglichen (gregor)
 * Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...) (gregor)
