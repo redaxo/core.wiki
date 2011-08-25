@@ -20,7 +20,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * jquery ui als standard einsetzen
 * shutdown exception problem. fehler werfen geht bei shutdown nicht. logger kann bei shutdown nichts mehr schreiben, da content bereits ausgeliefert worden ist.
 * Salt bei Passwortgenerierung verwenden
-* letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'],  entfernen (ooredaxo/article/category, rex_article) (markus)
 * XOutputfilter / Andreas
 ** abspecken, keine backendersetzungen
 * TinyMce / Andreas
@@ -50,9 +49,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** medien sortierbar nach name und tablehead feldern
 ** blaettern einbauen
 ** blocked_extensions evtl. erweitern
-* benutzerverwaltung
-** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
-** Umgang mit Userrechten - eine permission klasse erweiterbar über addons..., $REX['PERM'][] loswerden
 * dashboard
 ** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
 * textile (jan)
@@ -67,14 +63,11 @@ Weitere Wiki-Infos auf [[_pages]]
 * rex_sql
 ** Prepared Statements in Verbindung mit update(), insert() etc.
 ** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
-* devmode bei system einfuehren und dann libs nicht cachen etc.
 * mb_func_overload = 7 per default einsetzen, da redaxo nun aussschliesslich utf8
-* login, eingeloggt bleiben, mit checkbox einbauen, cookiebased
 * design vom ralph einbauen, als basis
 ** medien/kategorieauwahl, blockauswahl statt select als css
 * Sprachabhängige rex_form
 * be_search auflösen
-* generated article/media-Data aus $Rex entfernen
 * Ueberall prepared-statements verwenden
 * api funktionen in eigene klasse verlagern (markus)
 * REX_VARS
@@ -109,6 +102,12 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* benutzerverwaltung (gregor)
+** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
+** Umgang mit Userrechten - eine permission klasse erweiterbar über addons..., $REX['PERM'][] loswerden
+* login, eingeloggt bleiben, mit checkbox einbauen, cookiebased (gregor)
+* letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'],  entfernen (ooredaxo/article/category, rex_article) (markus)
+* generated article/media-Data aus $Rex entfernen
 * umgang mit utf8 - alle lokalen dumps mit utf-8 versehen, keine warning wenn datenbank nicht default utf8, addons von anderen muessen sich selbst um uft8 kümmern (gregor)
 * magic quotes func. keys in arrays must be stripslashed (gregor)
 * subpages mit hasLayout=false ermöglichen (gregor)
