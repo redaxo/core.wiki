@@ -11,10 +11,10 @@ Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch
 |_. REDAXO 4 |_. REDAXO 5 |
 | $REX['SERVER'] etc. | rex::getProperty('server')<br /> rex::setProperty('server', $value) |
 | $REX['REDAXO'] | rex::isBackend() |
-| $REX['USER'] | rex::getUser() |
 | $REX['CUR_CLANG'] |rex_clang::getId() |
 | $REX['CLANG'] | rex_clang::getAll() |
 | $REX['MOD_REWRITE'] | _existiert nicht mehr_ |
+| $REX['USER']<br /> $REX['USER']->hasPerm('myperm[]') | rex::getUser()<br /> rex::getUser()->hasPerm('myperm[]') |
 | $REX['PERM'][] = 'myperm[]' | rex_perm::register('myperm[]', $name = null)<br />_zweiter (optionaler) Parameter ist ein Bezeichner, der in der Rechteverwaltung erscheint_ |
 | $REX['EXTPERM'][] = 'myperm[]' | rex_perm::register('myperm[]', $name = null, rex_perm::OPTIONS) |
 | $REX['EXTRAPERM'][] = 'myperm[]' | rex_perm::register('myperm[]', $name = null, rex_perm::EXTRAS) |
