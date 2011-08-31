@@ -14,6 +14,7 @@ Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch
 | $REX['CUR_CLANG'] |rex_clang::getId() |
 | $REX['CLANG'] | rex_clang::getAll() |
 | $REX['MOD_REWRITE'] | _existiert nicht mehr_ |
+| $REX['TABLE_PREFIX'] | rex::getTablePrefix()<br /> rex::getTable($table) _(ergibt: 'rex_'.$table)_ |
 | $REX['USER']<br /> $REX['USER']->hasPerm('myperm[]') | rex::getUser()<br /> rex::getUser()->hasPerm('myperm[]') |
 | $REX['PERM'][] = 'myperm[]' | rex_perm::register('myperm[]', $name = null)<br />_zweiter (optionaler) Parameter ist ein Bezeichner, der in der Rechteverwaltung erscheint_ |
 | $REX['EXTPERM'][] = 'myperm[]' | rex_perm::register('myperm[]', $name = null, rex_perm::OPTIONS) |
