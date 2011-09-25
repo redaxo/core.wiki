@@ -24,6 +24,8 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Removed: register_globals, allow_call_time_pass_reference, and register_long_arrays ini options
 ** Removed: session_is_registered(), session_registered(), and session_unregister()
 
+* pruefen ob eine apc implementierung der system caches sinn macht (falls apc verfuegbar, koennte viele der io operationen sparen)
+
 
 
 * jquery ui als standard einsetzen
