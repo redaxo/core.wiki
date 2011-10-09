@@ -92,7 +92,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Abhängigkeiten auflösen
 ** mediapool / linkmap in rex_form
 ** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... )
-** rex_article in index_fe.inc.php
 ** rex_ooArticle/Category in _rex_cast_var()
 ** rex_ooMedia in rex_formatter
 * Lastchanges alle Aenderungen nachtragen
