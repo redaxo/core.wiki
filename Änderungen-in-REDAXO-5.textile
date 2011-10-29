@@ -98,7 +98,7 @@ Dadurch, dass die Dateien aus den Objekten heraus eingebunden werden (damit $thi
 
 Der Klassenordner ("classes") heißt jetzt "lib". Die Klassen in diesem Ordner (und Unterordnern) müssen nicht mehr manuell über include/require eingebunden werden, dies übernimmt das autoloading bei Bedarf automatisch.
 
-Der "files"-Ordner heißt jetzt "assets".
+Der "files"-Ordner heißt jetzt "media".
 
 Die Sprachdateien im "lang"-Ordner werden automatisch dem Sprachkatalog hinzugefügt.
 
