@@ -39,7 +39,9 @@ h3. Funktionen und Klassen
 
 h3. rex_sql
 
-...
+|_. REDAXO 4 |_. REDAXO 5 |
+|$sql->setWhere('myid="35" OR abc="zdf"') |$sql->setWhere('myid = :id OR anotherfield = :field', array('id' => 3, 'field' => '')) oder $sql->setWhere(array('id' => 3, 'field' => ''))|
+| $sql->setQuery('UPDATE rex_table SET a="$i" WHERE myid="35" ')|$sql->setQuery('UPDATE rex_table SET a=? WHERE myid="35" ', $i)|
 
 h3. Packages (AddOns/PlugIns)
 
