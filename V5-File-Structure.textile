@@ -13,15 +13,14 @@ structure finally confirmed.
 | /redaxo/data/addons/addonname/ | private help/backup files of "addonname" | rex_path::addonData($addon, $file) |
 | /redaxo/data/addons/addonname/plugins/pluginname | private help/backup files of "pluginname" | rex_path::pluginData($addon, $plugin, $file) |
 | /redaxo/src/ | | rex_path::src($file) |
-| /redaxo/src/5.0/ | | rex_path::version($file) |
-| /redaxo/src/5.0/core/ | libs, pages of  | rex_path::core($file) |
-| /redaxo/src/5.0/addons/addonname/ | | rex_path::addon($addon, $file) |
-| /redaxo/src/5.0/addons/addonname/pages/ | pages of addon | |
-| /redaxo/src/5.0/addons/addonname/lib/ | classes, lib with autoloaded function | |
-| /redaxo/src/5.0/addons/addonname/assets/ | public help files, will be copied to public folder | |
-| /redaxo/src/5.0/addons/addonname/(un)install.(sql/php) | | |
-| /redaxo/src/5.0/addons/addonname/config.inc.php | | |
-| /redaxo/src/5.0/addons/addonname/package.yml | definitions of addon like version, author, pages | |
-| /redaxo/src/5.0/addons/addonname/plugins/pluginname | | rex_path::plugin($addon, $plugin, $file) |
+| /redaxo/src/core/ | libs, pages of  | rex_path::core($file) |
+| /redaxo/src/addons/addonname/ | | rex_path::addon($addon, $file) |
+| /redaxo/src/addons/addonname/pages/ | pages of addon | |
+| /redaxo/src/addons/addonname/lib/ | classes, lib with autoloaded function | |
+| /redaxo/src/addons/addonname/assets/ | public help files, will be copied to public folder | |
+| /redaxo/src/addons/addonname/(un)install.(sql/php) | | |
+| /redaxo/src/addons/addonname/config.inc.php | | |
+| /redaxo/src/addons/addonname/package.yml | definitions of addon like version, author, pages | |
+| /redaxo/src/addons/addonname/plugins/pluginname | | rex_path::plugin($addon, $plugin, $file) |
 
 $file, $params and $pathType are optional parameters. Possible path types are rex_path::ABSOLUTE (default) and rex_path::RELATIVE.
