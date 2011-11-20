@@ -71,6 +71,10 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Update des Cores einbauen, + nachricht
 ** Sprachpaketsystem überlegen
 
+* form Klasse
+** addDateField, addTimeField, addDateTimeField 
+** Sprachabhängigkeit fehlt, Datensatz kann mehrsprachig sein, Aufbau wie bei rex_article
+** $func entfernen bzw. nicht mehr auswerten.
 * rex_sql
 ** Prepared Statements in Verbindung mit update(), insert() etc.
 ** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
