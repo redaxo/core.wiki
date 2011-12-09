@@ -41,9 +41,9 @@ h3. Funktionen und Klassen
 h3. rex_sql
 
 |_. REDAXO 4 |_. REDAXO 5 |
-|$sql->setWhere('myid="35" OR abc="zdf"') |$sql->setWhere('myid = :id OR anotherfield = :field', array('id' => 3, 'field' => '')) oder $sql->setWhere(array('id' => 3, 'field' => ''))|
-| $sql->setQuery('UPDATE rex_table SET a="$i" WHERE myid="35" ')|$sql->setQuery('UPDATE rex_table SET a=? WHERE myid="35" ', array($i))|
-| $sql->setQuery('SELECT * FROM a_rex_table WHERE col_str = "$adf" and col_int = "4"')|$sql->setQuery('SELECT * FROM '. self::TABLE .' WHERE col_str = :mystr and col_int = :myint', array('mystr' => $adf, ':myint' => 4))|
+|$sql->setWhere('myid="35" OR abc="zdf"') | $sql->setWhere('myid = :id OR abc = :abc', array(':id' => 3, ':abc' => 'zdf')) oder $sql->setWhere(array('id' => 3, 'abc' => 'zdf'))|
+| $sql->setQuery('UPDATE rex_table SET a="$i" WHERE myid="35" ') | $sql->setQuery('UPDATE rex_table SET a=? WHERE myid="35" ', array($i))|
+| $sql->setQuery('SELECT * FROM rex_table WHERE col_str = "$adf" and col_int = "4"') | $sql->setQuery('SELECT * FROM rex_table WHERE col_str = :mystr and col_int = :myint', array(':mystr' => $adf, ':myint' => 4))|
 
 h3. Packages (AddOns/PlugIns)
 
