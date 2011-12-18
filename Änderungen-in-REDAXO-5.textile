@@ -26,6 +26,7 @@ h3. Funktionen und Klassen
 
 |_. REDAXO 4 |_. REDAXO 5 |
 | OOArticle<br /> OOCategory<br /> OOMedia<br /> OOMediaCategory<br />rex_navigation | rex_ooArticle<br /> rex_ooCategory<br /> rex_ooMedia<br /> rex_ooMediaCategory<br />rex_ooNavigation |
+| $article->getDescription() | $article->getValue('art_description') |
 | rex_register_extension()<br /> rex_register_extension_point() | rex_extension::register()<br /> rex_extension::registerPoint() |
 | rex_title()<br />rex_info()<br />rex_warning()<br />_etc._ | rex_view::title()<br />rex_view::info()<br />rex_view::warning()<br />_etc._ |
 | rex_put_file_contents() | rex_file::put()<br /> rex_file::putCache() _(JSON-formatiert)_ <br /> rex_file::putConfig() _(YAML-formatiert)_ |
