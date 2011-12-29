@@ -3,7 +3,7 @@ Arbeiten mit Github:
 [[https://github.com/blog/844-forking-with-the-edit-button]]
 [[https://github.com/blog/843-the-merge-button]]
 
-*[[Änderungen in REDAXO 5]]*
+*[[Änderungen in REDAXO5]]*
 
 Weitere Wiki-Infos auf [[_pages]]
 
