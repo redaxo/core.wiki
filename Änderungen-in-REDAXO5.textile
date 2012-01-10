@@ -47,6 +47,11 @@ h3. rex_sql
 | $sql->setQuery('UPDATE rex_table SET a="$i" WHERE myid="35" ') | $sql->setQuery('UPDATE rex_table SET a=? WHERE myid="35" ', array($i))|
 | $sql->setQuery('SELECT * FROM rex_table WHERE col_str = "$adf" and col_int = "4"') | $sql->setQuery('SELECT * FROM rex_table WHERE col_str = :mystr and col_int = :myint', array(':mystr' => $adf, ':myint' => 4))|
 
+h3. rex_form
+
+|_. REDAXO 4 |_. REDAXO 5 |
+| $form = rex_form::factory('table', 'legend', 'id="'.$id.'"', 'post', false, 'my_form_class'); | $form = new my_form_class('table', 'legend', 'id="'.$id.'"', 'post', false);<br /> __oder__<br /> $form = my_form_class::factory('table', 'legend', 'id="'.$id.'"', 'post', false); |
+
 h3. Packages (AddOns/PlugIns)
 
 Package ist der neue gemeinsame Oberbegriff für AddOns und PlugIns.
