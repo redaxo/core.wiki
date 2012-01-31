@@ -21,11 +21,18 @@ h3. REX_VALUE[id='1' Name='Wert']
 
 |_. Name |_. Wert |_. Ausgabe |
 | formtype | text | @<input type="text" name="VALUE[1]" value="REX_VALUE[1]" />@ |
+| formtype | password | @<input type="password" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | radio | @<input type="radio" name="VALUE[1]" value="1" />@ |
 | formtype | radios | @<input type="radio" name="VALUE[1][]" value="formoptions-value" /><label>formoptions-name</label>@ |
 | formtype | checkbox | @<input type="checkbox" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | checkboxes | @<input type="checkbox" name="VALUE[1][]" value="formoptions-value" /><label>formoptions-name</label>@ |
 | formtype | textarea | @<textarea name="VALUE[1]">REX_VALUE[1]</textarea>@ |
 | formtype | select | @<select name="VALUE[1]"><option value="formoptions-value">formoptions-name</option></select>@ |
+| formoptions | name1=value1;name2=value2;<br />oder<br />SELECT name, value FROM ...  | @<option value="value1">name1</option>@ oder<br />checkboxes oder <br />radios |
 
-| formoptions | name1=value1;name2=value2; | @<select name="VALUE[1]"><option value="formoptions-value">formoptions-name</option></select>@ |
+
+
+h3. REX_LINK[id='1' Name='Wert']
+
+|_. Name |_. Wert |_. Ausgabe |
+| params | key1=value1;key2=value2 | ...?key1=value1&key2=value2 |
