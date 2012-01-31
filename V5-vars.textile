@@ -20,6 +20,7 @@ h2. Ideen
 h3. REX_VALUE[id='1' Name='Wert']
 
 |_. Name |_. Wert |_. Ausgabe |
+| formlabel | Mein Label | @<label>Mein Label</label>@ |
 | formtype | text | @<input type="text" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | password | @<input type="password" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | radio | @<input type="radio" name="VALUE[1]" value="1" />@ |
