@@ -36,3 +36,9 @@ h3. REX_LINK[id='1' Name='Wert']
 
 |_. Name |_. Wert |_. Ausgabe |
 | params | key1=value1;key2=value2 | ...?key1=value1&key2=value2 |
+
+
+h3. REX_MEDIA[id='1' Name='Wert']
+
+|_. Name |_. Wert |_. Ausgabe |
+| resize | ImgTypeName | @<img src=/index.php?rex_img_type=ImgTypeName&rex_img_file=ImageFileName@ |
