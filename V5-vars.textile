@@ -17,6 +17,12 @@ h2. Ideen
 * REX_IS_MEDIALIST
 
 
+h3. REX_VARS[id='1' Name='Wert']
+
+|_. Name |_. Wert |_. Ausgabe |
+| attributes | id=id;class=klasse1 klasse2;onchange=... |  |
+
+
 h3. REX_VALUE[id='1' Name='Wert']
 
 |_. Name |_. Wert |_. Ausgabe |
@@ -42,4 +48,4 @@ h3. REX_LINK[id='1' Name='Wert']
 h3. REX_MEDIA[id='1' Name='Wert']
 
 |_. Name |_. Wert |_. Ausgabe |
-| resize | ImgTypeName | @<img src=/index.php?rex_img_type=ImgTypeName&rex_img_file=ImageFileName@ |
+| mediatype | MediaTypeName | @<img src=/index.php?rex_media_type=MediaTypeName&rex_media_file=MediaFileName@ |
