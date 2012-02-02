@@ -54,6 +54,12 @@ Weitere Wiki-Infos auf [[_pages]]
 ** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
 * MetaInfo (markus)
 ** Callback um z.b. sprachunab. metafields zu erreichen
+** API bauen, um bei anderen AddOn z.B. bei Install, diese verwenden zu können und somit einfacher erweiterbar machen
+** Vielleicht noch sowas wie eine “repair” Funktion, die nur vorhandene Dinge korrigiert. Z.B. Tabellenspalten nicht loescht und neu anlegt..
+** Angleichung der Formatierung.. 
+*** |1|2| → 1,2
+*** |true| => 1 oder null
+*** den rest noch prüfen
 * Medienpool (jan)
 ** mit nativer Sprachunterscheidung
 ** mit Mountpoints, statt aktuellem Aufbau?
@@ -185,4 +191,4 @@ Weitere Wiki-Infos auf [[_pages]]
 * Struktur mit plugins Content und Linkmap als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
-Todos REX Version 5, [[Todos v5]], [[V5 Feature-Docs]], [[V5 Vars]]
+[[V5 Feature-Docs]], [[V5 Vars]]
