@@ -19,11 +19,6 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Naechste Schritte*
 
-* Php 5.4 removed deprecations checken:
-** Removed: break/continue $var syntax
-** Removed: register_globals, allow_call_time_pass_reference, and register_long_arrays ini options
-** Removed: session_is_registered(), session_registered(), and session_unregister()
-
 * pruefen ob eine apc implementierung der system caches sinn macht (falls apc verfuegbar, koennte viele der io operationen sparen)
 
 * session fixation
@@ -116,6 +111,10 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* Php 5.4 removed deprecations checken: (gregor)
+** Removed: break/continue $var syntax
+** Removed: register_globals, allow_call_time_pass_reference, and register_long_arrays ini options
+** Removed: session_is_registered(), session_registered(), and session_unregister()
 * Magic quotes Problematik (markus)
 * Ueberall prepared-statements verwenden
 * addon
