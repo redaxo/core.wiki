@@ -44,9 +44,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** sitemap/baum als plugin hinzufügen, eventuell rex api verwenden fuer verschieben, kopieren, drag and drop ?
 ** ein und ausklappbar
 ** prios der artikel und kategorien in den sprachen identisch
-* REXSeo (jeandeluxe)
-** mehrsprachigkeit beachten
-** zeichensaetze beachten, z.b. wenn chinesisch, anderen urlsprache verwenden
 * MetaInfo (markus)
 ** Callback um z.b. sprachunab. metafields zu erreichen
 ** API bauen, um bei anderen AddOn z.B. bei Install, diese verwenden zu können und somit einfacher erweiterbar machen
@@ -108,86 +105,3 @@ Weitere Wiki-Infos auf [[_pages]]
 
 * Updates von alter Version als AddOn.
 ** mit alter ISO-Installation, bzw. alter fehlerhafter UTF-8-Installation
-
-*Erledigt*
-
-* Php 5.4 removed deprecations checken: (gregor)
-** Removed: break/continue $var syntax
-** Removed: register_globals, allow_call_time_pass_reference, and register_long_arrays ini options
-** Removed: session_is_registered(), session_registered(), and session_unregister()
-* Magic quotes Problematik (markus)
-* Ueberall prepared-statements verwenden
-* addon
-** optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
-* benutzerverwaltung (gregor)
-** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
-** Umgang mit Userrechten - eine permission klasse erweiterbar über addons..., $REX['PERM'][] loswerden
-* login, eingeloggt bleiben, mit checkbox einbauen, cookiebased (gregor)
-* letzten Überreste von $REX['ART'], $REX['RE_ID'], $REX['RE_CAT_ID'],  entfernen (ooredaxo/article/category, rex_article) (markus)
-* generated article/media-Data aus $Rex entfernen
-* umgang mit utf8 - alle lokalen dumps mit utf-8 versehen, keine warning wenn datenbank nicht default utf8, addons von anderen muessen sich selbst um uft8 kümmern (gregor)
-* magic quotes func. keys in arrays must be stripslashed (gregor)
-* subpages mit hasLayout=false ermöglichen (gregor)
-* Startdateien evtl. umorganisieren (master.inc, functions.inc, packages.inc, ...) (gregor)
-* prefix für exceptions angleichen (rex_) (gregor)
-* Setup: keine Packages einbinden, nur unser Standardlayout (ggf. zu Beginn installieren) (gregor)
-* rex_request/post .. lassen, aber auf klasse umleiten (gregor)
-* Abhängigkeiten auflösen
-** strucure / linkmap in Systempage (desweitern sind $REX['START_ARTICLE_ID'], $REX['NOTFOUND_ARTICLE_ID'] und $REX['DEFAULT_TEMPLATE_ID'] jetzt eigentlich Addonspezifisch... ) (gregor)
-** rex_article in rex_addClang() und rex_deleteClang() (gregor)
-** rex_ooArticle in rex_getUrl()  (markus)
-** rex_getUrl() kann eigentlich einfach ins Struktur-Addon (?), falls ja, auch rex_redirect()  (markus)
-* compat Addon muss in Ladereihenfolge ganz oben stehen (gregor)
-* Datenbankstruktur
-** slice tabelle mit prior statt linked-list (markus)
-* rex_sql: method chaining für setWhere(), setValue() etc. (markus)
-* rex_tabindex() entfernen (markus)
-* REX_VARS
-** in der Callback sollten alle params zur Vergügung stehen (Bspl. REX_ARTICLE, id, ctype, field fehlen) (markus)
-** rex_var verwendet intern noch serialize, besser mit json (markus)
-* Iterator in rex_sql implementieren (markus)
-* Datenbank handling umstellen auf PDO, http://php.net/pdo (markus)
-* Abhängigkeiten auflösen
-** ==rex_ooMedia::_getExtension() im Image Manager (rex_image)== (gregor)
-** ==rex_ooMedia::_getFormattedSize()== in Import/Export (subpage=import) (gregor)
-* attribute in der DB mit JSON statt php serialize speichern (gregor)
-* config-Ordner auflösen 
-** DB-Settings außerhalb des Versionsordners lagern (gregor)
-** clang.inc.php in den generated-Ordner verschieben (gregor)
-** master.inc in yml (gregor)
-** addon/plugin config über rex_config speichern (gregor)
-* DB-Tabellen der Addons bei Addon-Installation erstellen (nicht bei REX-Installation) (gregor)
-* Sprachschlüssel in Addons verschieben (gregor)
-* "TYPE=" durch "ENGINE=" ersetzen (mysql) (gregor)
-* JSON in generated metafiles verwenden -> schneller als require(..PHP-Datei) 
-** Artikel und Kategorien (markus)
-** Medien und Medienkategorien (gregor)
-* Bessere Fehlermeldungen wenn Code mit eval ausgeführt wird (wenn möglich soll der Programmierer eines Moduls/Tempaltes/xxx nicht merken dass wir eval() nutzen, sondern ihm sollte eine Fehlermeldung mit Zeilennummer zu seinem Code bekommen) -> rex_variableStream (gregor)
-* lib Ordner nutzen (image manager, phpmailer) (markus)
-* rex_config verwenden (statt DYN-Bereiche) (gregor)
-* rexConfig (markus)
-* Metadata funktionen aus Metadaten formular in separaten Reiter (markus)
-* Setup 
-** mit Zeitzonen/Land Einstellung (markus)
-** MySQL Versionsüberprüfung (markus)
-* Uebersetzungen fuer Rechte/Optionen einpflegen (markus)
-* Mediapool/Linkmap-Funktionen aus standard.js in Addon verschieben (markus)
-* Klassen in PHP5 Syntax ueberfuehren (gregor)
-* Umbennenungen
-** rex_file → rex_media, rex_file_category → rex_media_category (gregor)
-** OOArticle, OOAddon etc. → rex_ooArticle, rex_ooAddon etc. (gregor)
-** $REX[‘VF’] → $REX[‘VERSION_FOLDER’] (gregor)
-** i18n → rex_i18n, $I18N → $REX[‘I18N’] (gregor)
-** redaxo/include/ -> redaxo/src/ ($REX['INCLUDE_PATH'] zeigt auf redaxo/src/5.0/) (gregor)
-* Javascript-Dateien (jquery, standard.js) von REDAXO-Version abhängig machen (markus)
-* UTF-8 (gregor)
-** Demos in UTF8
-** Alle Sprachdateien in UTF8
-** Alle ISO Ueberreste entfernen
-* Medienpool als eigenes AddOn bauen (jan)
-* Module als eigenes AddOn bauen (jan)
-* Templates als eigenes AddOn bauen (markus)
-* Benutzerverwaltung als eigenes AddOn bauen (jan)
-* Struktur mit plugins Content und Linkmap als eigenes AddOn bauen (markus)
-* Classloader statt includes (markus)
-
