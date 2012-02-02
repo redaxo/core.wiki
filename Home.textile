@@ -87,6 +87,7 @@ Weitere Wiki-Infos auf [[_pages]]
 * be_search auflösen
 * api funktionen in eigene klasse verlagern (markus)
 * REX_VARS
+** [[V5 Vars]]
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
 ** sinnvolle Erweiterungen
 *** REX_MEDIA, output="urlonly,height,width" field="name"
@@ -191,4 +192,3 @@ Weitere Wiki-Infos auf [[_pages]]
 * Struktur mit plugins Content und Linkmap als eigenes AddOn bauen (markus)
 * Classloader statt includes (markus)
 
-[[V5 Feature-Docs]], [[V5 Vars]]
