@@ -64,11 +64,8 @@ Weitere Wiki-Infos auf [[_pages]]
 ** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
 * textile (jan)
 ** markitup integrieren, so dass man verschiedene klassen hat, die man verwenden kann und die einfach integrieren kann
-* addon
-** optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
-* InstallAddon (jan)
-** für AddOns und PlugIns
-** Update des Cores einbauen, + nachricht
+* InstallAddon (gregor)
+** PlugIns
 ** Sprachpaketsystem überlegen
 
 * form Klasse
@@ -82,7 +79,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** medien/kategorieauwahl, blockauswahl statt select als css
 * Sprachabhängige rex_form
 * be_search auflösen
-* Ueberall prepared-statements verwenden
 * api funktionen in eigene klasse verlagern (markus)
 * REX_VARS
 ** einzeilig ersetzen für richtige Zeilennummern in Fehlermeldungen
@@ -102,7 +98,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
-* Magic quotes Problematik (markus)
 * Strukturfunktionen von Inhaltsfunktionen trennen?
 * rex_navigation (jan)
 ** mit festen ids als array übergebbar / optional, -> setCategoryIdsasArray(array());
@@ -114,6 +109,10 @@ Weitere Wiki-Infos auf [[_pages]]
 
 *Erledigt*
 
+* Magic quotes Problematik (markus)
+* Ueberall prepared-statements verwenden
+* addon
+** optisch verbessern. Fehlermeldungen, nach installation anker zu addon, plugins aufklappbar
 * benutzerverwaltung (gregor)
 ** recht, rollen vergeben zu dürfen und user anzulegen, aber keine admins, ausser man ist selbst
 ** Umgang mit Userrechten - eine permission klasse erweiterbar über addons..., $REX['PERM'][] loswerden
