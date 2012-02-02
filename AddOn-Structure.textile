@@ -1,8 +1,0 @@
-Plugin Content
-
-* Feld: Aktionen neben Metadaten einbauen
-** dort die Verschiebe und sonstwasfunktionen einsetzen
-
-EPs für abtraktes Andocken an Kategorien oder Artikel so dass man z.B. später etwas bauen kann wie, 
--> klick auf artikel -> liste alle funktionen auf -> z.B. verschiebe artikel
-
