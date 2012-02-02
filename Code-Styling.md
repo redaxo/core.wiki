@@ -4,6 +4,7 @@
 * Remove trailing whitespace (if the editor supports this)
 * Empty line at end of file
 * Generally single quotes
+* No php-closing (?>) tag at end of file 
 
 ```php
 <?php
