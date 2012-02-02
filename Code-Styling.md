@@ -1,7 +1,7 @@
 * Two spaces for indentation, no tabs
 * Unix line delimiters (LF)
 * UTF-8 without BOM
-* Remove trailing whitespace (if the editor support this)
+* Remove trailing whitespace (if the editor supports this)
 * Empty line at end of file
 * Generally single quotes
 
