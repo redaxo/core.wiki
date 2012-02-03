@@ -22,9 +22,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * pruefen ob eine apc implementierung der system caches sinn macht (falls apc verfuegbar, koennte viele der io operationen sparen)
 
 * session fixation
-
-* jquery ui als standard einsetzen
-* shutdown exception problem. fehler werfen geht bei shutdown nicht. logger kann bei shutdown nichts mehr schreiben, da content bereits ausgeliefert worden ist.
 * Salt bei Passwortgenerierung verwenden
 * XOutputfilter / Andreas
 ** abspecken, keine backendersetzungen
