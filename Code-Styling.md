@@ -1,3 +1,5 @@
+## PHP
+
 * Two spaces for indentation, no tabs
 * Unix line delimiters (LF)
 * UTF-8 without BOM
@@ -28,3 +30,15 @@ class myclass
 }
  
 ```
+
+
+## CSS
+
+### Naming selectors
+
+* Selector names should describe the content.
+* Names are lowercase.
+* Use full descriptive words.
+* Cascade the name, using a dash (-) as a separator.
+* Distinct words in the class name are separated by a dash. It's clear, readable and gives the underscore a well-deserved break.
+* Use names that describe the content, rather than the presentation
