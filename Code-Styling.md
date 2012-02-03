@@ -40,5 +40,5 @@ class myclass
 * Names are lowercase.
 * Use full descriptive words.
 * Cascade the name, using a dash (-) as a separator.
-* Distinct words in the class name are separated by a dash. It's clear, readable and gives the underscore a well-deserved break.
+* Distinct words in the class name are separated by a dash.
 * Use names that describe the content, rather than the presentation
