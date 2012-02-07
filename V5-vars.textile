@@ -21,6 +21,7 @@ h3. REX_VARS[id='1' Name='Wert']
 
 |_. Name |_. Wert |_. Ausgabe |
 | attributes | id=id;class=klasse1 klasse2;onchange=... |  |
+| comment | Navigationstemplate |  |
 
 
 h3. REX_VALUE[id='1' Name='Wert']
