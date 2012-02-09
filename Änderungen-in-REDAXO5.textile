@@ -31,18 +31,21 @@ h3. Funktionen und Klassen
 | rex_title()<br />rex_info()<br />rex_warning()<br />_etc._ | rex_view::title()<br />rex_view::info()<br />rex_view::warning()<br />_etc._ |
 | rex_put_file_contents() | rex_file::put()<br /> rex_file::putCache() _(JSON-formatiert)_ <br /> rex_file::putConfig() _(YAML-formatiert)_ |
 | rex_get_file_contents() | rex_file::get()<br /> rex_file::getCache()<br /> rex_file::getConfig() |
-| rex_replace_dynamic_contents() | _Existiert nicht mehr, da dynamische Inhalte in eigenen Dateien gespeichert werden sollen_ |
+| rex_replace_dynamic_contents() | _Entfernt, da dynamische Inhalte in eigenen Dateien gespeichert werden sollen_ |
 | rex_deleteDir()<br /> rex_deleteFiles()<br /> rex_createDir()<br />rex_copyDir() | rex_dir::delete()<br /> rex_dir::deleteFiles()<br /> rex_dir::create()<br /> rex_dir::copy() |
+| rex_absPath() | rex_path::absolute() |
 | rex_send_file()<br /> rex_send_resource()<br /> rex_send_article()<br /> rex_send_content() | rex_response::sendFile()<br /> rex_response::sendResource()<br /> rex_response::sendArticle()<br /> rex_response::sendContent() |
-| $I18N->msg()<br />rex_translate() | rex_i18n::msg()<br />rex_i18n::translate() |
-| rex_lang_is_utf8() | _Existiert nicht mehr, da REDAXO 5 immer UTF8 verwendet_ |
-| rex_create_lang() | _Existiert nicht mehr, da rex_i18n nun statisch ist_ |
-| OOAddon::getProperty($addon, $property)<br /> OOAddon::isAvailable($addon)<br /> OOPlugin::isInstalled($addon, $plugin)<br /> _etc._ | rex_addon::get($addon)->getProperty($property)<br /> rex_addon::get($addon)->isAvailable()<br /> rex_plugin::get($addon, $plugin)->isInstalled()<br /> _etc._ |
-| rex_hasBackendSession() | rex_backend_login::hasSession() |
-| rex_split_string() | rex_string::split() |
-| rex_addslashes() | _Standardfunktionen: addslashes() / addcslashes()_ |
-| rex_highlight_string()<br /> rex_highlight_file() | rex_string::highlight() |
 | rex_generateAll()<br /> rex_deleteAll() | rex_deleteCache() |
+| rex_call_func()<br /> rex_check_callable() | _Entfernt, stattdessen: call_user_func() / call_user_func_array()_<br /> _Entfernt, stattdessen: is_callable()_ |
+| rex_split_string() | rex_string::split() |
+| rex_addslashes() | _Entfernt, stattdessen: addslashes() / addcslashes()_ |
+| rex_highlight_string()<br /> rex_highlight_file() | rex_string::highlight() |
+| rex_tabindex() | _Entfernt_ |
+| rex_hasBackendSession() | rex_backend_login::hasSession() |
+| $I18N->msg()<br />rex_translate() | rex_i18n::msg()<br />rex_i18n::translate() |
+| rex_lang_is_utf8() | _Entfernt, da REDAXO 5 immer UTF8 verwendet_ |
+| rex_create_lang() | _Entfernt, da rex_i18n nun statisch ist_ |
+| OOAddon::getProperty($addon, $property)<br /> OOAddon::isAvailable($addon)<br /> OOPlugin::isInstalled($addon, $plugin)<br /> _etc._ | rex_addon::get($addon)->getProperty($property)<br /> rex_addon::get($addon)->isAvailable()<br /> rex_plugin::get($addon, $plugin)->isInstalled()<br /> _etc._ |
 
 h3. Extension Points
 
