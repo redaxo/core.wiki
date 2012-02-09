@@ -39,6 +39,15 @@ h3. Funktionen und Klassen
 | rex_create_lang() | _Existiert nicht mehr, da rex_i18n nun statisch ist_ |
 | OOAddon::getProperty($addon, $property)<br /> OOAddon::isAvailable($addon)<br /> OOPlugin::isInstalled($addon, $plugin)<br /> _etc._ | rex_addon::get($addon)->getProperty($property)<br /> rex_addon::get($addon)->isAvailable()<br /> rex_plugin::get($addon, $plugin)->isInstalled()<br /> _etc._ |
 | rex_hasBackendSession() | rex_backend_login::hasSession() |
+| rex_split_string() | rex_string::split() |
+| rex_addslashes() | _Standardfunktionen: addslashes() / addcslashes()_ |
+| rex_highlight_string()<br /> rex_highlight_file() | rex_string::highlight() |
+| rex_generateAll()<br /> rex_deleteAll() | rex_deleteCache() |
+
+h3. Extension Points
+
+|_. REDAXO 4 |_. REDAXO 5 |
+| ALL_GENERATED | CACHE_DELETED |
 
 h3. rex_sql
 
