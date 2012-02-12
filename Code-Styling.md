@@ -11,21 +11,69 @@
 ```php
 <?php
 
-class myclass
+class rex_my_class
 {
   private $value;
 
-  public function myfunction($param1, $param2 = null, $param3 = 'default')
+  protected
+    $value1 = array(),
+    $value2,
+    $value3 = '';
+
+  static private
+    $staticValue1,
+    $staticValue2;
+
+  public function myFunction($param1, $param2 = null, $param3 = 'default')
   {
     $this->value = $param2;
+    self::$staticValue1 = 'abc'. $param2 .'def';
+    self::myStaticFunction();
+
     if($param1)
     {
-      doSomething();
+      doSomething($param1, $param3);
     }
     else
     {
       doSomethingOther();
     }
+    $var = $param1 == null ? 'value1' : 'value2';
+
+    $count = getCount();
+    for($i = 0; $i < $count; ++$i)
+    {
+      // do something
+    }
+    foreach($this->value1 as $key => $value)
+    {
+      // do something
+    }
+
+    switch($param3)
+    {
+      case 1: doSomething1(); break;
+      case 2: doSomething2(); break;
+      default: doSomethingDefault();
+    }
+    switch($param3)
+    {
+      case 1: 
+        doSomething11(); 
+        doSomething12(); 
+        break;
+      case 2: 
+      case 3:
+        doSomething2(); 
+        break;
+      default: 
+        doSomethingDefault();
+    }
+  }
+
+  static protected function myStaticFunction()
+  {
+    // do something
   }
 }
  
