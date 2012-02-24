@@ -34,9 +34,9 @@ h3. REX_VALUE[id='1' Name='Wert']
 | formtype | url | @<input type="url" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | number | @<input type="number" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | range | @<input type="range" name="VALUE[1]" value="REX_VALUE[1]" />@<br />min. max, size über params |
-| formtype | weitere HTML5 Typen | ... | 
+| formtype | weitere HTML5 Typen | ... |
 | formtype | radio | @<input type="radio" name="VALUE[1]" value="1" />@ |
-| formtype | radios | @<input type="radio" name="VALUE[1][]" value="formoptions-value" /><label>formoptions-name</label>@ ||
+| formtype | radios | @<input type="radio" name="VALUE[1][]" value="formoptions-value" /><label>formoptions-name</label>@ |
 | formtype | checkbox | @<input type="checkbox" name="VALUE[1]" value="REX_VALUE[1]" />@ |
 | formtype | checkboxes | @<input type="checkbox" name="VALUE[1][]" value="formoptions-value" /><label>formoptions-name</label>@ |
 | formtype | textarea | @<textarea name="VALUE[1]">REX_VALUE[1]</textarea>@ |
