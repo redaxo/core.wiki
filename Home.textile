@@ -70,7 +70,6 @@ Weitere Wiki-Infos auf [[_pages]]
 ** Einfache Möglichkeit schaffen, Arrays in einer Spalte zu speichern, und zurück zu bekommen
 * design vom ralph einbauen, als basis
 ** medien/kategorieauwahl, blockauswahl statt select als css
-* Sprachabhängige rex_form
 * be_search auflösen
 * api funktionen in eigene klasse verlagern (markus)
 * REX_VARS
