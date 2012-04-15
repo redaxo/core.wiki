@@ -88,7 +88,6 @@ Weitere Wiki-Infos auf [[_pages]]
 * Lastchanges alle Aenderungen nachtragen
 * Setup
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
-** Problem mit Addonabhängigkeiten bei erneutem Setup, Beispiel: url_rewrite aktivieren, Setup neu starten, Fehler: Struktur kann nicht deaktiviert werden
 * Umbenennungen
 ** In allen Funktionen/Klassen/DB-Tabellen die noch die Addon rxid im Namen haben, diese mit dem AddonKey ersetzen
 * Strukturfunktionen von Inhaltsfunktionen trennen?
