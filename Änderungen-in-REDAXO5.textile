@@ -47,6 +47,7 @@ h3. Funktionen und Klassen
 | rex_create_lang() | _Entfernt, da rex_i18n nun statisch ist_ |
 | OOAddon::getProperty($addon, $property)<br /> OOAddon::isAvailable($addon)<br /> OOPlugin::isInstalled($addon, $plugin)<br /> _etc._ | rex_addon::get($addon)->getProperty($property)<br /> rex_addon::get($addon)->isAvailable()<br /> rex_plugin::get($addon, $plugin)->isInstalled()<br /> _etc._ |
 | rex_install_dump()<br />rex_organize_priorities() | rex_sql_util::importDump()<br />rex_sql_util::organizePriorities() |
+| rex_getAttributes()<br />rex_setAttributes() | _In der Form entfernt, stattdessen rex_sql::getArrayValue() und rex_sql::setArrayValue()_ |
 
 h3. Extension Points
 
