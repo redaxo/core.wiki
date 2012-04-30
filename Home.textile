@@ -80,10 +80,6 @@ Weitere Wiki-Infos auf [[_pages]]
 *** ...
 ** In PHP möglich machen
 * fragmente verwendung (thomas) und api vollenden (markus)
-* Abhängigkeiten auflösen
-** mediapool / linkmap in rex_form
-** rex_ooArticle/Category in _rex_cast_var()
-** rex_ooMedia in rex_formatter
 * Lastchanges alle Aenderungen nachtragen
 * Setup
 ** schoener, Schritte anzeigen die noch zu durchlaufen sind, fertige Module anbieten, fertige Demos anbieten (beschreibungstext fuer demo)
