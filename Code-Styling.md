@@ -24,6 +24,9 @@
 ```php
 <?php
 
+// single quotes for strings
+$var = 'a string';
+
 // spaces around binary operators ("=", "+", "."…) and after ","
 $a = $b + $c;
 $str = $str1 . $str2 . 'end';
