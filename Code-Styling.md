@@ -122,7 +122,7 @@ switch ($var)
     doSomething2();
     break;
   default:
-    throw new rex_exception("Unexpeced case ". $var);
+    throw new rex_exception('Unexpeced case ' . $var);
 }
 ```
 
