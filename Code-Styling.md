@@ -124,6 +124,19 @@ switch ($var)
   default:
     throw new rex_exception('Unexpeced case ' . $var);
 }
+
+try
+{
+  doSomething();
+}
+catch(rex_sql_exception $e)
+{
+  // …
+}
+catch(rex_exception $)
+{
+  // …
+}
 ```
 
 ### Classes / Functions
