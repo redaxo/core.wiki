@@ -1,19 +1,136 @@
-## PHP
+## All files
 
 * Two spaces for indentation, no tabs
 * Unix line delimiters (LF)
 * UTF-8 without BOM
 * Remove trailing whitespace (if the editor supports this)
 * Empty line at end of file
-* Generally single quotes
-* No php-closing (?>) tag at end of file 
+
+## PHP
+
+### PHP Tags
+
+* Start php code always with `<?php` (wrong: `<?` or `<?=`)
+* No php-closing `?>` tag at end of file
+
+### Naming Conventions
+
+* **classes**: only lowercase with underscores, no camelCase, start with "rex_" (example: *rex_my_class*)
+* **methods/functions/variables**: camelCase, no underscores (example: *doSomething*)
+* **constants**: only uppercase, with underscores (example: *MY_CONSTANT*)
+
+### Basics
 
 ```php
 <?php
 
-class rex_my_class
+// spaces around binary operators ("=", "+", "."…) and after ","
+$a = $b + $c;
+$str = $str1 . $str2 . 'end';
+$sub = substr($str, 0, 5);
+
+// lowercase constants "null", "true" and "false"
+$var1 = null;
+$var2 = true;
+
+// lowercase "array"
+// spaces after "," and around "=>", but not around paranthesis
+$arr1 = array($val1, $val2, $val3);
+$arr2 = array($key1 => $val1, $key2 => $val2);
+
+$arr3 = array(
+  $key1 => $value1,
+  $key2 => $value2,
+  $key3 => $value3
+);
+
+// optional vertical alignment by spaces
+$var      = $operand1 + $op2;
+$otherVar = $op3      + $operand3;
+$var3     = $op5      + $op6;
+
+$array = array(
+  $key      => $value1,
+  $otherKey => $value2
+);
+```
+
+### Control Structures
+
+```php
+<?php
+
+// spaces before "(" and around binary operators ("&&", "||"…)
+// always with braces, in their own line
+if ($a || !$b)
 {
-  private $value;
+  // …
+}
+elseif ($c)
+{
+  // …
+}
+else
+{
+  // …
+}
+
+// many conditions
+if ($condition1 && $condition2
+  || $condition3 && $condition4
+  || $condition5 && $condition6)
+{
+  // …
+}
+
+// spaces around "?", ":" and "?:"
+$var1 = $condition ? $a : $b;
+$var2 = $c ?: $d;
+
+// spaces after ";"
+for ($i = 0; $i < $count; ++$i)
+{
+  // …
+}
+
+// spaces around "as" and "=>"
+foreach ($array as $key => $value)
+{
+  // …
+}
+
+switch ($var)
+{
+  case 1: doSomething1(); break;
+  case 2: doSomething2(); break;
+  default: doSomethingDefault();
+}
+
+switch ($var)
+{
+  case 1:
+    doSomething1a();
+    doSomething1b();
+    break;
+  case 2:
+  case 3:
+    doSomething2();
+    break;
+  default:
+    doSomethingDefault();
+}
+```
+
+### Classes / Functions
+
+```php
+<?php
+
+class rex_my_class extends rex_parent_class
+{
+  // declare visibility for properties, don't use "var $variable"
+  // spaces around "="
+  private $value = null;
 
   protected
     $value1 = array(),
@@ -24,51 +141,13 @@ class rex_my_class
     $staticValue1,
     $staticValue2;
 
+  // declare visibility for methods
+  // spaces after "," and around "="
   public function myFunction($param1, $param2 = null, $param3 = 'default')
   {
-    $this->value = $param2;
-    self::$staticValue1 = 'abc'. $param2 .'def';
+    $this->value = $param1;
+    self::$staticValue1 = $param2;
     self::myStaticFunction();
-
-    if($param1)
-    {
-      doSomething($param1, $param3);
-    }
-    else
-    {
-      doSomethingOther();
-    }
-    $var = $param1 == null ? 'value1' : 'value2';
-
-    $count = getCount();
-    for($i = 0; $i < $count; ++$i)
-    {
-      // do something
-    }
-    foreach($this->value1 as $key => $value)
-    {
-      // do something
-    }
-
-    switch($param3)
-    {
-      case 1: doSomething1(); break;
-      case 2: doSomething2(); break;
-      default: doSomethingDefault();
-    }
-    switch($param3)
-    {
-      case 1: 
-        doSomething11(); 
-        doSomething12(); 
-        break;
-      case 2: 
-      case 3:
-        doSomething2(); 
-        break;
-      default: 
-        doSomethingDefault();
-    }
   }
 
   static protected function myStaticFunction()
@@ -76,7 +155,6 @@ class rex_my_class
     // do something
   }
 }
- 
 ```
 
 
