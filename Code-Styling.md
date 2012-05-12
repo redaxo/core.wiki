@@ -102,6 +102,7 @@ foreach ($array as $key => $value)
   // …
 }
 
+// switch structure ALWAYS with default case
 switch ($var)
 {
   case 1: doSomething1(); break;
@@ -109,6 +110,7 @@ switch ($var)
   default: doSomethingDefault();
 }
 
+// switch structure with exception in default case, when not required for algorithm
 switch ($var)
 {
   case 1:
@@ -120,7 +122,7 @@ switch ($var)
     doSomething2();
     break;
   default:
-    doSomethingDefault();
+    throw new rex_exception("Unexpeced case ". $var);
 }
 ```
 
