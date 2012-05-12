@@ -133,7 +133,7 @@ catch(rex_sql_exception $e)
 {
   // …
 }
-catch(rex_exception $)
+catch(rex_exception $e)
 {
   // …
 }
