@@ -129,11 +129,11 @@ try
 {
   doSomething();
 }
-catch(rex_sql_exception $e)
+catch (rex_sql_exception $e)
 {
   // …
 }
-catch(rex_exception $e)
+catch (rex_exception $e)
 {
   // …
 }
