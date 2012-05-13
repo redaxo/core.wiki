@@ -5,6 +5,8 @@ Arbeiten mit Github:
 
 *[[Änderungen in REDAXO5]]*
 
+*[[Code-Styling]]*
+
 Weitere Wiki-Infos auf [[_pages]]
 
 *Es darf weitergemacht werden.. Folgende Aufgaben wären zu vergeben: (bitte dahinter einfach den Namen schreiben wenn das jemand übernimmt)*
