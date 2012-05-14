@@ -5,7 +5,7 @@ Arbeiten mit Github:
 
 *[[Änderungen in REDAXO5]]*
 
-*[[Code-Styling]]*
+*[[Coding Standards]]*
 
 Weitere Wiki-Infos auf [[_pages]]
 
