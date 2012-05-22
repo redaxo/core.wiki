@@ -14,10 +14,13 @@ structure finally confirmed.
 | /redaxo/data/addons/addonname/plugins/pluginname | private help/backup files of "pluginname" | rex_path::pluginData($addon, $plugin, $file) |
 | /redaxo/src/ | | rex_path::src($file) |
 | /redaxo/src/core/ | libs, pages of  | rex_path::core($file) |
+| /redaxo/src/core/tests/ | automated tests for core classes/functionality | |
 | /redaxo/src/addons/addonname/ | | rex_path::addon($addon, $file) |
 | /redaxo/src/addons/addonname/pages/ | pages of addon | |
 | /redaxo/src/addons/addonname/lib/ | classes, lib with autoloaded function | |
+| /redaxo/src/addons/addonname/vendor/ | classes, lib not considered for autoloading | |
 | /redaxo/src/addons/addonname/assets/ | public help files, will be copied to public folder | |
+| /redaxo/src/addons/addonname/tests/ | automated tests for addon classes/functionality | |
 | /redaxo/src/addons/addonname/(un)install.(sql/php) | | |
 | /redaxo/src/addons/addonname/config.inc.php | | |
 | /redaxo/src/addons/addonname/package.yml | definitions of addon like version, author, pages | |
