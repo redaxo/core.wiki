@@ -64,25 +64,19 @@ $array = array(
 <?php
 
 // spaces before "(" and around binary operators ("&&", "||"…)
-// always with braces, in their own line
-if ($a || !$b)
-{
+// no new line before "{"
+if ($a || !$b) {
   // …
-}
-elseif ($c)
-{
+} elseif ($c) {
   // …
-}
-else
-{
+} else {
   // …
 }
 
 // many conditions
 if ($condition1 && $condition2
   || $condition3 && $condition4
-  || $condition5 && $condition6)
-{
+  || $condition5 && $condition6) {
   // …
 }
 
@@ -91,28 +85,24 @@ $var1 = $condition ? $a : $b;
 $var2 = $c ?: $d;
 
 // spaces after ";"
-for ($i = 0; $i < $count; ++$i)
-{
+for ($i = 0; $i < $count; ++$i) {
   // …
 }
 
 // spaces around "as" and "=>"
-foreach ($array as $key => $value)
-{
+foreach ($array as $key => $value) {
   // …
 }
 
 // switch structure ALWAYS with default case
-switch ($var)
-{
+switch ($var) {
   case 1: doSomething1(); break;
   case 2: doSomething2(); break;
   default: doSomethingDefault();
 }
 
 // switch structure with exception in default case, when not required for algorithm
-switch ($var)
-{
+switch ($var) {
   case 1:
     doSomething1a();
     doSomething1b();
@@ -125,16 +115,11 @@ switch ($var)
     throw new rex_exception('Unexpeced case ' . $var);
 }
 
-try
-{
+try {
   doSomething();
-}
-catch (rex_sql_exception $e)
-{
+} catch (rex_sql_exception $e) {
   // …
-}
-catch (rex_exception $e)
-{
+} catch (rex_exception $e) {
   // …
 }
 ```
@@ -144,6 +129,7 @@ catch (rex_exception $e)
 ```php
 <?php
 
+// "{" in new line (for classes and methods)
 class rex_my_class extends rex_parent_class
 {
   // declare visibility for properties, don't use "var $variable"
