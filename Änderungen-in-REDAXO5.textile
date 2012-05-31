@@ -11,7 +11,7 @@ Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch
 |_. REDAXO 4 |_. REDAXO 5 |
 | $REX['SERVER'] etc. | rex::getProperty('server')<br /> rex::setProperty('server', $value) |
 | $REX['REDAXO'] | rex::isBackend() |
-| $REX['CUR_CLANG'] |rex_clang::getId() |
+| $REX['CUR_CLANG'] |rex_clang::getCurrentId() |
 | $REX['CLANG'] | rex_clang::getAll() |
 | $REX['MOD_REWRITE'] | _existiert nicht mehr_ |
 | $REX['TABLE_PREFIX'] | rex::getTablePrefix()<br /> rex::getTable($table) _(ergibt: 'rex_'.$table)_ |
