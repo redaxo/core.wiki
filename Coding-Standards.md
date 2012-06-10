@@ -3,7 +3,7 @@
 * Two spaces for indentation, no tabs
 * Unix line delimiters (LF)
 * UTF-8 without BOM
-* Remove trailing whitespace (if the editor supports this)
+* Remove trailing whitespace
 * Empty line at end of file
 
 ## PHP
@@ -76,7 +76,8 @@ if ($a || !$b) {
 // many conditions
 if ($condition1 && $condition2
   || $condition3 && $condition4
-  || $condition5 && $condition6) {
+  || $condition5 && $condition6
+) {
   // …
 }
 
