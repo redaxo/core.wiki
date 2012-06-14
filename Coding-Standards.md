@@ -1,3 +1,5 @@
+this styles are applied automatically using https://github.com/gharlan/redaxo_coding_standards
+
 ## All files
 
 * Two spaces for indentation, no tabs
