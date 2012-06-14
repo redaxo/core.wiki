@@ -1,4 +1,4 @@
-this styles are applied automatically using https://github.com/gharlan/redaxo_coding_standards
+this styles are applied automatically using https://github.com/redaxo/coding_standards
 
 ## All files
 
