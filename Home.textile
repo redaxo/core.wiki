@@ -5,7 +5,7 @@ Arbeiten mit Github:
 
 *[[Änderungen in REDAXO5]]*
 
-*[[Coding Standards]]*
+"*Coding Standards*":https://github.com/redaxo/coding_standards/wiki
 
 Weitere Wiki-Infos auf [[_pages]]
 
