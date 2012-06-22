@@ -56,6 +56,7 @@ h3. Extension Points
 
 |_. REDAXO 4 |_. REDAXO 5 |
 | ALL_GENERATED | CACHE_DELETED |
+| OOMEDIA_IS_IN_USE | MEDIA_IS_IN_USE |
 
 h3. rex_sql
 
