@@ -55,6 +55,7 @@ Weitere Wiki-Infos auf [[_pages]]
 ** medien sortierbar nach name und tablehead feldern
 ** blaettern einbauen
 ** blocked_extensions evtl. erweitern
+** Kategorien verschieben
 * dashboard
 ** weitere widgets überlegen, für admins - last logins, letzte aenderungen, letzter forumseintrag in redaxo,  info von install. neuestes addons,module ..
 * textile (jan)
