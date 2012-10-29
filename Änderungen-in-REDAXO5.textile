@@ -76,12 +76,13 @@ Package ist der neue gemeinsame Oberbegriff für AddOns und PlugIns.
 
 Die statischen Package-Informationen, wie Version, Autor etc. sollten statt in der config.inc.php, in der neuen package.yml stehen. In dieser Datei kann auch angegeben werden, welche REDAXO-Version, welche PHP-Extensions oder welche AddOns und PlugIns benötigt werden (wird automatisch überprüft). Beispiel:
 
-bc.. name: Dashboard
-version: '1.3'
+bc.. version: '1.3'
 author: Markus Staab
 supportpage: forum.redaxo.de
-perm: be_dashboard[]
+
 navigation:
+  title: Dashboard
+  perm: be_dashboard[]
   block: system
   
 requires:
