@@ -120,7 +120,7 @@ else
 
 p. Innerhalb von Klassen und Funktionen, wo das Package nicht über $this zur Verfügung steht, kann so auf die Daten zugegriffen werden:
 
-bc. $name = rex_addon::get('myaddon')->getProperty('name');
+bc. $author = rex_addon::get('myaddon')->getProperty('author');
 
 Alle Dateien (package.yml, config.inc.php, install.inc.php, uninstall.inc.php etc.) sind optional.
 
