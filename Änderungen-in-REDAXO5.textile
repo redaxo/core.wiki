@@ -26,7 +26,10 @@ h3. REX_VAR
 
 |_. REDAXO 4 |_. REDAXO 5 |
 | VALUE[] | REX_INPUT_VALUE[] |
-| REX_MEDIA_BUTTON[1] | REX_MEDIA[id=1 widget=1] |
+| REX_LINK_BUTTON[id=1] | REX_LINK[id=1 widget=1] |
+| REX_LINKLIST_BUTTON[id=1] | REX_LINKLIST[id=1 widget=1] |
+| REX_MEDIA_BUTTON[id=1] | REX_MEDIA[id=1 widget=1] |
+| REX_MEDIALIST_BUTTON[id=1] | REX_MEDIALIST[id=1 widget=1] |
 
 h3. Funktionen und Klassen
 
