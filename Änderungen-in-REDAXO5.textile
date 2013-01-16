@@ -22,6 +22,12 @@ Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch
 | $REX['HTDOCS_PATH']<br /> $REX['INCLUDE_PATH']<br /> $REX['FRONTEND_PATH']<br /> $REX['MEDIAFOLDER']<br /> $REX['FRONTEND_FILE'] | rex_path (siehe [[hier|V5 File Structure]]) |
 | $REX['ADDON'] | rex_addon bzw. rex_plugin (siehe unten) |
 
+h3. REX_VAR
+
+|_. REDAXO 4 |_. REDAXO 5 |
+| VALUE[] | REX_INPUT_VALUE[] |
+| REX_MEDIA_BUTTON[1] | REX_MEDIA[id=1 widget=1] |
+
 h3. Funktionen und Klassen
 
 |_. REDAXO 4 |_. REDAXO 5 |
