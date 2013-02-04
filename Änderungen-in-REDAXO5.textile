@@ -1,9 +1,5 @@
 *_Hinweis: Die Liste ist noch nicht vollständig, auch können sich hier genannte Dinge bis zum Release noch ändern!_*
 
-h3. Kompatibilität
-
-In REDAXO 5 hat sich einiges geändert. Um den Umstieg leichter zu gestalten und "alte" AddOns lauffähig zu machen, gibt es ein "compat" Addon mit den beiden PlugIns "4.x" und "3.x". Dadurch kann man zukünftig selbst entscheiden, bis wohin man die Kompatibilität haben möchte. Die hier genannten Änderungen werden größtenteils durch das "4.x"-PlugIn unterstützt.
-
 h3. $REX
 
 Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch die statische Klasse "rex", viele Dinge aus $REX werden nun aber an anderen Stellen gelagert. AddOn-spezifische Dinge sollten zum Beispiel direkt in den neuen AddOn-Objekten gelagert werden (siehe unten). Möchte man aber mal etwas modulübergreifend zwischenlagern o. ä., dann kann man dafür durchaus die Methoden @rex::setProperty()@ und @rex::getProperty()@ verwenden.
@@ -157,12 +153,3 @@ $this->setConfig($key, $value);
 $value = $this->getConfig($key);
 
 p. Des Weiteren können Daten im Ordner "redaxo/data/addons/$addonName" abgelegt werden, der Pfad ist über @rex_path::addonData($addon)@ und @rex_addon::get($addon)->getDataPath()@, bzw. @$this->getDataPath()@ erreichbar.
-
-Wenn man seine AddOns nicht sofort anpassen möchte, bietet es sich an, zumindest die folgende package.yml hinzuzufügen. Dadurch kann das AddOn nur installiert werden, wenn REDAXO im Kompatibilitätsmodus läuft.
-
-bc. requires:
-  addons:
-    compat:
-      plugins:
-        4.x:
-          min-version: '1.0'
