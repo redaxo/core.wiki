@@ -75,7 +75,7 @@ h3. rex_sql
 h3. rex_form
 
 |_. REDAXO 4 |_. REDAXO 5 |
-| $form = rex_form::factory('table', 'legend', 'id="'.$id.'"', 'post', false, 'my_form_class'); | $form = new my_form_class('table', 'legend', 'id="'.$id.'"', 'post', false);<br /> _oder_<br /> $form = my_form_class::factory('table', 'legend', 'id="'.$id.'"', 'post', false); |
+| $form = rex_form::factory('table', 'legend', 'id="'.$id.'"', 'post', false, 'my_form_class'); | $form = new my_form_class('table', 'legend', 'id="'.$id.'"', 'post', false);<br /> __oder__<br /> $form = my_form_class::factory('table', 'legend', 'id="'.$id.'"', 'post', false); |
 
 h3. Packages (AddOns/PlugIns)
 
@@ -84,7 +84,7 @@ Package ist der neue gemeinsame Oberbegriff für AddOns und PlugIns.
 |_. REDAXO 4 |_. REDAXO 5 |
 | (un)install.inc.php | (un)install.php |
 | config.inc.php | package.yml<br >boot.php |
-| classes/ | lib/<br /> vendor/ _(für externe Klassen)_ |
+| classes/ | lib/<br /> vendor/ __(für externe Klassen)__ |
 | files/ | assets/ |
 | pages/index.inc.php | pages/index.php |
 

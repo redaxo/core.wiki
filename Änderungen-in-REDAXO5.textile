@@ -75,7 +75,7 @@ h3. rex_sql
 h3. rex_form
 
 |_. REDAXO 4 |_. REDAXO 5 |
-| $form = rex_form::factory('table', 'legend', 'id="'.$id.'"', 'post', false, 'my_form_class'); | $form = new my_form_class('table', 'legend', 'id="'.$id.'"', 'post', false);<br /> __oder__<br /> $form = my_form_class::factory('table', 'legend', 'id="'.$id.'"', 'post', false); |
+| $form = rex_form::factory('table', 'legend', 'id="'.$id.'"', 'post', false, 'my_form_class'); | $form = new my_form_class('table', 'legend', 'id="'.$id.'"', 'post', false);<br /> _oder_<br /> $form = my_form_class::factory('table', 'legend', 'id="'.$id.'"', 'post', false); |
 
 h3. Packages (AddOns/PlugIns)
 
@@ -84,13 +84,15 @@ Package ist der neue gemeinsame Oberbegriff für AddOns und PlugIns.
 |_. REDAXO 4 |_. REDAXO 5 |
 | (un)install.inc.php | (un)install.php |
 | config.inc.php | package.yml<br >boot.php |
-| classes/ | lib/<br /> vendor/ __(für externe Klassen)__ |
+| classes/ | lib/<br /> vendor/ _(für externe Klassen)_ |
 | files/ | assets/ |
 | pages/index.inc.php | pages/index.php |
 
 Die statischen Package-Informationen, wie Version, Autor etc. sollten statt in der config.inc.php, in der neuen package.yml stehen. In dieser Datei kann auch angegeben werden, welche REDAXO-Version, welche PHP-Extensions oder welche AddOns und PlugIns benötigt werden (wird automatisch überprüft). Beispiel:
 
-bc.. version: '1.3'
+```yaml
+package: be_dashboard
+version: '1.3'
 author: Markus Staab
 supportpage: forum.redaxo.de
 
@@ -100,20 +102,14 @@ navigation:
   block: system
   
 requires:
-  redaxo:
-    version: '5.0'
+  redaxo: '~5.1'
   php
-    min-version: '5.3.4'
+    version: '>=5.3.4'
     extensions: [gd, xml]
-  addons:
-    structure:
-      version: '1.0'
-      plugins:
-        content:
-          min-version: '1.3'
-    modules:
-      min-version: '1.0'  
-      max-version: '1.1'
+  packages:
+    structure: '5.0.1'
+    structure/content: '>5.0, <5.2'
+```
 
 p. Es können aber auch weiterhin Package-Informationen in der config.inc.php gesetzt werden, aber nicht mehr über $REX['ADDON'], sondern über die neue package api. Das aktuelle Objekt (rex_addon oder rex_plugin) ist in den Dateien (config.inc.php, install.inc.php, pages/index.inc.php etc.) über $this erreichbar.
 
