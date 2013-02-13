@@ -81,13 +81,6 @@ h3. Packages (AddOns/PlugIns)
 
 Package ist der neue gemeinsame Oberbegriff für AddOns und PlugIns.
 
-|_. REDAXO 4 |_. REDAXO 5 |
-| (un)install.inc.php | (un)install.php |
-| config.inc.php | package.yml<br >boot.php |
-| classes/ | lib/<br /> vendor/ __(für externe Klassen)__
-| files/ | assets/ |
-| pages/index.inc.php | pages/index.php |
-
 Die statischen Package-Informationen, wie Version, Autor etc. sollten statt in der config.inc.php, in der neuen package.yml stehen. In dieser Datei kann auch angegeben werden, welche REDAXO-Version, welche PHP-Extensions oder welche AddOns und PlugIns benötigt werden (wird automatisch überprüft). Beispiel:
 
 bc.. version: '1.3'
