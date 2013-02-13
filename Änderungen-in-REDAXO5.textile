@@ -88,7 +88,7 @@ Package ist der neue gemeinsame Oberbegriff für AddOns und PlugIns.
 | files/ | assets/ |
 | pages/index.inc.php | pages/index.php |
 
-Die statischen Package-Informationen, wie Version, Autor etc. sollten statt in der config.inc.php, in der neuen package.yml stehen. In dieser Datei kann auch angegeben werden, welche REDAXO-Version, welche PHP-Extensions oder welche AddOns und PlugIns benötigt werden (wird automatisch überprüft). Beispiel:
+Die statischen Package-Informationen, wie Version, Autor etc. sollten statt in der boot.php (ehemals config.inc.php), in der neuen package.yml stehen. In dieser Datei kann auch angegeben werden, welche REDAXO-Version, welche PHP-Extensions oder welche AddOns und PlugIns benötigt werden (wird automatisch überprüft). Beispiel:
 
 ```yaml
 package: be_dashboard
@@ -111,13 +111,13 @@ requires:
     structure/content: '>5.0, <5.2'
 ```
 
-p. Es können aber auch weiterhin Package-Informationen in der config.inc.php gesetzt werden, aber nicht mehr über $REX['ADDON'], sondern über die neue package api. Das aktuelle Objekt (rex_addon oder rex_plugin) ist in den Dateien (config.inc.php, install.inc.php, pages/index.inc.php etc.) über $this erreichbar.
+p. Es können aber auch weiterhin Package-Informationen in der boot.php gesetzt werden, aber nicht mehr über $REX['ADDON'], sondern über die neue package api. Das aktuelle Objekt (rex_addon oder rex_plugin) ist in den Dateien (boot.php, install.php, pages/index.php etc.) über $this erreichbar.
 
-Beispiel config.inc.php:
+Beispiel boot.php:
 
 bc. $this->setProperty('author', 'Markus Staab');
 
-Beispiel install.inc.php:
+Beispiel install.php:
 
 bc.. $error = '';
 
@@ -132,7 +132,7 @@ p. Innerhalb von Klassen und Funktionen, wo das Package nicht über $this zur Ve
 
 bc. $author = rex_addon::get('myaddon')->getProperty('author');
 
-Alle Dateien (package.yml, config.inc.php, install.inc.php, uninstall.inc.php etc.) sind optional.
+Außer der package.yml sind alle Dateien (boot.php, install.php, uninstall.php etc.) optional. Die package.yml benötigt auf jeden Fall die “package”- und “version”-Angabe.
 
 Dadurch, dass die Dateien aus den Objekten heraus eingebunden werden (damit $this zur Verfügung steht), sind globale Variablen nicht mehr automatisch verfügbar. 
 
