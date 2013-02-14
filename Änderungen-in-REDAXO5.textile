@@ -100,7 +100,7 @@ navigation:
   title: Dashboard
   perm: be_dashboard[]
   block: system
-  
+
 requires:
   redaxo: '~5.1'
   php
@@ -134,7 +134,7 @@ bc. $author = rex_addon::get('myaddon')->getProperty('author');
 
 Außer der package.yml sind alle Dateien (boot.php, install.php, uninstall.php etc.) optional. Die package.yml benötigt auf jeden Fall die “package”- und “version”-Angabe.
 
-Dadurch, dass die Dateien aus den Objekten heraus eingebunden werden (damit $this zur Verfügung steht), sind globale Variablen nicht mehr automatisch verfügbar. 
+Dadurch, dass die Dateien aus den Objekten heraus eingebunden werden (damit $this zur Verfügung steht), sind globale Variablen nicht mehr automatisch verfügbar.
 
 Der Klassenordner ("classes") heißt jetzt "lib". Die Klassen in diesem Ordner (und Unterordnern) müssen nicht mehr manuell über include/require eingebunden werden, dies übernimmt das autoloading bei Bedarf automatisch.
 
