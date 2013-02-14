@@ -3,7 +3,7 @@ Arbeiten mit Github:
 [[https://github.com/blog/844-forking-with-the-edit-button]]
 [[https://github.com/blog/843-the-merge-button]]
 
-*[[Änderungen in REDAXO5]]*
+*[[Aenderungen in REDAXO 5]]*
 
 "*Coding Standards*":https://github.com/redaxo/coding_standards/wiki
 "*Coding Standards Skripte für deinen Editor*":https://github.com/redaxo/coding_standards/wiki/Coding-standards-scripts-for-editors
