@@ -96,7 +96,7 @@ version: '1.3'
 author: Markus Staab
 supportpage: forum.redaxo.de
 
-navigation:
+page:
   title: Dashboard
   perm: be_dashboard[]
   block: system
