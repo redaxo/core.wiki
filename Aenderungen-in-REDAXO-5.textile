@@ -5,7 +5,9 @@ h3. $REX
 Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch die statische Klasse "rex", viele Dinge aus $REX werden nun aber an anderen Stellen gelagert. AddOn-spezifische Dinge sollten zum Beispiel direkt in den neuen AddOn-Objekten gelagert werden (siehe unten). Möchte man aber mal etwas modulübergreifend zwischenlagern o. ä., dann kann man dafür durchaus die Methoden @rex::setProperty()@ und @rex::getProperty()@ verwenden.
 
 |_. REDAXO 4 |_. REDAXO 5 |
-| $REX['SERVER'] etc. | rex::getProperty('server')<br /> rex::setProperty('server', $value) |
+| $REX['KEY'] etc. | rex::getProperty('key')<br /> rex::setProperty('key', $value) |
+| $REX['SERVER'] | rex::getServer()<br /> rex::getServerUrl() |
+| $REX['SERVERNAME'] | rex::getServerName() |
 | $REX['REDAXO'] | rex::isBackend() |
 | $REX['CUR_CLANG'] |rex_clang::getCurrentId() |
 | $REX['CLANG'] | rex_clang::getAll() |
