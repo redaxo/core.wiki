@@ -1,6 +1,6 @@
 h2. OOArticle :: rex_article
 
-table{width: 100%;}. 
+table{\width: 100%;}. 
 |_. REDAXO 4 |_. REDAXO 5 |
 | getArticleById() | get() |
 
