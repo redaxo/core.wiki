@@ -1,6 +1,6 @@
 ##### Inhalt
-[OOArticle :: rex_article](#ooarticle)  
-[OOMedia :: rex_media](#oomedia)  
+"OOArticle :: rex_article"://#ooarticle
+"OOMedia :: rex_media"://#oomedia
 
 <a name="ooarticle"></a>
 
