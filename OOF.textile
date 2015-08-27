@@ -1,6 +1,7 @@
-##### Inhalt
-"OOArticle :: rex_article"://#ooarticle
-"OOMedia :: rex_media"://#oomedia
+h2. Inhalt
+
+"OOArticle :: rex_article":#ooarticle
+"OOMedia :: rex_media":#oomedia
 
 <a name="ooarticle"></a>
 
