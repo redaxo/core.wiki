@@ -1,0 +1,9 @@
+h2. OOArticle :: rex_article
+
+| getArticleById() | get() |
+
+
+h2. OOMedia :: rex_media
+
+| getMediaByFilename() | get() |
+
