@@ -1,9 +1,16 @@
+##### Inhalt
+[OOArticle :: rex_article](#ooarticle)  
+[OOMedia :: rex_media](#oomedia)  
+
+<a name="ooarticle"></a>
+
 h2. OOArticle :: rex_article
 
-table{\width: 100%;}. 
+table{width: 100%;}. 
 |_. REDAXO 4 |_. REDAXO 5 |
 | getArticleById() | get() |
 
+<a name="oomedia"></a>
 
 h2. OOMedia :: rex_media
 
