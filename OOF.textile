@@ -1,10 +1,12 @@
 h2. OOArticle :: rex_article
 
+table{width: 100%;}. 
 |_. REDAXO 4 |_. REDAXO 5 |
 | getArticleById() | get() |
 
 
 h2. OOMedia :: rex_media
 
+table{width: 100%;}. 
 |_. REDAXO 4 |_. REDAXO 5 |
 | getMediaByFilename() | get() |
