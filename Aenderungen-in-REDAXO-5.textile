@@ -36,7 +36,7 @@ h3. Funktionen und Klassen
 | rex_article | rex_article_content |
 | OOArticle::isValid()<br /> OOCategory::isValid()<br /> OOMedia::isValid()<br /> OOMediaCategory::isValid() | _Entfernt, stattdessen: "$art instanceof rex_article" etc._ |
 | $article->getDescription()<br />$article->isStartPage() | $article->getValue('art_description')<br />$article->isStartArticle() |
-| rex_register_extension()<br /> rex_register_extension_point() | rex_extension::register()<br /> rex_extension::registerPoint() |
+| rex_register_extension()<br /> rex_register_extension_point()<br /> REX_EXTENSION_EARLY<br /> REX_EXTENSION_LATE | rex_extension::register()<br /> rex_extension::registerPoint()<br /> rex_extension::EARLY<br /> rex_extension::LATE |
 | rex_title()<br />rex_info()<br />rex_warning()<br />_etc._ | rex_view::title()<br />rex_view::info()<br />rex_view::warning()<br />_etc._ |
 | rex_put_file_contents() | rex_file::put()<br /> rex_file::putCache() _(JSON-formatiert)_ <br /> rex_file::putConfig() _(YAML-formatiert)_ |
 | rex_get_file_contents() | rex_file::get()<br /> rex_file::getCache()<br /> rex_file::getConfig() |
