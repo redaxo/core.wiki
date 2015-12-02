@@ -18,7 +18,9 @@
         </div>
     </div>
 
+</fieldset>
 
+<fieldset class="form-horizontal">
     <legend>Medien</legend>
     
     <div class="form-group">
