@@ -10,7 +10,7 @@ Die globale Variable $REX wurde entfernt. Im Allgemeinen wurde sie ersetzt durch
 | $REX['SERVERNAME'] | rex::getServerName() |
 | $REX['REDAXO'] | rex::isBackend() |
 | $REX['CUR_CLANG'] |rex_clang::getCurrentId() |
-| $REX['START_ARTICLE_ID'] |rex_article::getStartArticleId() |
+| $REX['START_ARTICLE_ID'] |rex_article::getSiteStartArticleId() |
 | $REX['CLANG'] | rex_clang::getAll() |
 | $REX['MOD_REWRITE'] | _existiert nicht mehr_ |
 | $REX['TABLE_PREFIX'] | rex::getTablePrefix()<br /> rex::getTable($table) _(ergibt: 'rex_'.$table)_ |
