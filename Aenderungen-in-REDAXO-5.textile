@@ -36,6 +36,7 @@ h3. Funktionen und Klassen
 |_. REDAXO 4 |_. REDAXO 5 |
 | OOArticle<br /> OOCategory<br /> OOMedia<br /> OOMediaCategory | rex_article<br /> rex_category<br /> rex_media<br /> rex_media_category |
 | rex_article | rex_article_content |
+| OOArticle::getArticleById()<br /> OOCategory::getCategoryById()<br /> OOMedia::getMediaByFilename()<br /> OOMediaCategory::getCategoryById() | rex_article::get()<br /> rex_category::get()<br /> rex_media::get()<br /> rex_media_category::get() |
 | OOArticle::isValid()<br /> OOCategory::isValid()<br /> OOMedia::isValid()<br /> OOMediaCategory::isValid() | _Entfernt, stattdessen: "$art instanceof rex_article" etc._ |
 | $article->getDescription()<br />$article->isStartPage() | $article->getValue('art_description')<br />$article->isStartArticle() |
 | rex_register_extension()<br /> rex_register_extension_point()<br /> REX_EXTENSION_EARLY<br /> REX_EXTENSION_LATE | rex_extension::register()<br /> rex_extension::registerPoint()<br /> rex_extension::EARLY<br /> rex_extension::LATE |
