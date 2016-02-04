@@ -27,7 +27,7 @@ h3. REX_VAR
 | VALUE[] | REX_INPUT_VALUE[] |
 | REX_HTML_VALUE[id=1] | REX_VALUE[id=1 output=html] |
 | INPUT_PHP | REX_INPUT_VALUE[] |
-| REX_PHP] | REX_VALUE[id=1 output=php] |
+| REX_PHP | REX_VALUE[id=1 output=php] |
 | REX_LINK_BUTTON[id=1] | REX_LINK[id=1 widget=1] |
 | REX_LINKLIST_BUTTON[id=1] | REX_LINKLIST[id=1 widget=1] |
 | REX_MEDIA_BUTTON[id=1] | REX_MEDIA[id=1 widget=1] |
