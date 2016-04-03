@@ -1,4 +1,4 @@
-*_Hinweis: Die Liste ist noch nicht vollständig, auch können sich hier genannte Dinge bis zum Release noch ändern!_*
+*_Hinweis: Die Liste ist noch nicht vollständig!_*
 
 h3. $REX
 
