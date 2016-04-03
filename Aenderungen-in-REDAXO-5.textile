@@ -49,7 +49,7 @@ h3. Funktionen und Klassen
 | rex_replace_dynamic_contents() | _Entfernt, da dynamische Inhalte in eigenen Dateien gespeichert werden sollen_ |
 | rex_deleteDir()<br /> rex_deleteFiles()<br /> rex_createDir()<br />rex_copyDir() | rex_dir::delete()<br /> rex_dir::deleteFiles()<br /> rex_dir::create()<br /> rex_dir::copy() |
 | rex_absPath() | rex_path::absolute() |
-| rex_send_file()<br /> rex_send_resource()<br /> rex_send_article()<br /> rex_send_content() | rex_response::sendFile()<br /> rex_response::sendResource()<br /> rex_response::sendArticle()<br /> rex_response::sendContent() |
+| rex_send_file()<br /> rex_send_resource()<br /> rex_send_article()<br /> rex_send_content()<br /) rex_redirect() | rex_response::sendFile()<br /> rex_response::sendResource()<br /> rex_response::sendArticle()<br /> rex_response::sendContent()<br /> rex_response::sendRedirect() |
 | rex_generateAll()<br /> rex_deleteAll() | rex_deleteCache() |
 | rex_call_func()<br /> rex_check_callable() | _Entfernt, stattdessen: call_user_func() / call_user_func_array()_<br /> _Entfernt, stattdessen: is_callable()_ |
 | rex_split_string() | rex_string::split() |
