@@ -38,7 +38,7 @@ h3. REX_VAR
 h3. Funktionen und Klassen
 
 |_. REDAXO 4 |_. REDAXO 5 |
-| OOArticle<br /> OOCategory<br /> OOMedia<br /> OOMediaCategory | rex_article<br /> rex_category<br /> rex_media<br /> rex_media_category |
+| OOArticle<br /> OOCategory<br /> OOMedia<br /> OOMediaCategory<br /> OOArticleSlice | rex_article<br /> rex_category<br /> rex_media<br /> rex_media_category<br /> rex_article_slice |
 | rex_article | rex_article_content |
 | OOArticle::getArticleById()<br /> OOCategory::getCategoryById()<br /> OOMedia::getMediaByFilename()<br /> OOMediaCategory::getCategoryById() | rex_article::get()<br /> rex_category::get()<br /> rex_media::get()<br /> rex_media_category::get() |
 | OOArticle::isValid()<br /> OOCategory::isValid()<br /> OOMedia::isValid()<br /> OOMediaCategory::isValid() | _Entfernt, stattdessen: "$art instanceof rex_article" etc._ |
