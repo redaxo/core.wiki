@@ -51,7 +51,7 @@ h3. Funktionen und Klassen
 | rex_deleteDir()<br /> rex_deleteFiles()<br /> rex_createDir()<br />rex_copyDir() | rex_dir::delete()<br /> rex_dir::deleteFiles()<br /> rex_dir::create()<br /> rex_dir::copy() |
 | rex_absPath() | rex_path::absolute() |
 | rex_send_file()<br /> rex_send_resource()<br /> rex_send_article()<br /> rex_send_content() | rex_response::sendFile()<br /> rex_response::sendResource()<br /> rex_response::sendArticle()<br /> rex_response::sendContent() |
-| rex_generateAll()<br /> rex_deleteAll() | rex_deleteCache() |
+| rex_generateAll()<br /> rex_deleteAll() | rex_delete_cache() |
 | rex_call_func()<br /> rex_check_callable() | _Entfernt, stattdessen: call_user_func() / call_user_func_array()_<br /> _Entfernt, stattdessen: is_callable()_ |
 | rex_split_string() | rex_string::split() |
 | rex_addslashes() | _Entfernt, stattdessen: addslashes() / addcslashes()_ |
