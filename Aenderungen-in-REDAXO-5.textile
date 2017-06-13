@@ -1,4 +1,5 @@
-*_Hinweis: Die Liste ist noch nicht vollständig!_*
+*_Hinweis: Diese Seite wurde nun in die Dokumentation übernommen:_ 
+https://redaxo.org/doku/master/aenderungen-v4-v5*
 
 h3. $REX
 
