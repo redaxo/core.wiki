@@ -8,6 +8,8 @@ REX5.x: [[https://redaxo.org/doku/master]]
 REX4.6: [[https://redaxo.org/doku/4.6]]
 
 
+//Links mit 404 >> Bitte um update.
+
 *[[Aenderungen in REDAXO 5]]*
 
 "*Coding Standards*":https://github.com/redaxo/coding_standards/wiki
