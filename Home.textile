@@ -12,7 +12,4 @@ REX4.6: [[https://redaxo.org/doku/4.6]]
 
 *[[Aenderungen in REDAXO 5]]*
 
-"*Coding Standards*":https://github.com/redaxo/coding_standards/wiki
-"*Coding Standards Skripte für deinen Editor*":https://github.com/redaxo/coding_standards/wiki/Coding-standards-scripts-for-editors
-
 Weitere Wiki-Infos auf [[_pages]]
