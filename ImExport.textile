@@ -1,8 +1,0 @@
-h2. ToDo
-
-* inkrementelles Datenbank- und Dateibackup unter Beachtung von Speicher- und Laufzeitlimit
-* Anpassung des Cronjobs
-* optionaler E-Mail-Versand der Backupdatei
-* Ausschluss bestimmter Dateien über deren Endung oder Name
-* Möglichkeit für Addons, über Extension Points das Backupverhalten zu beeinflussen: Angabe, ob bestimmte DB-Tabellen gar nicht, nur die Struktur oder alles gesichert werden soll
-* Sortierung der Sicherungsdateien nach Datum und Dateiname
