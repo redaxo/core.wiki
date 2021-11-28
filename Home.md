@@ -1,3 +1,3 @@
 ## Prozesse
 
-* [[Branch 'bugfix' in 'master' mergen]]
+* [[Branch 'bugfix' in 'main' mergen]]
